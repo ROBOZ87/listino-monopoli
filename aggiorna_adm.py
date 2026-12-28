@@ -4,7 +4,8 @@ import io
 import json
 from pypdf import PdfReader
 
-URL_PAGINA_ADM = "https://adm.gov.it"
+BASE_ADM = "https://adm.gov.it"
+URL_PAGINA_ADM = BASE_ADM + "/portale/monopoli/tabacchi/prezzi/prezzi_pubblico"
 
 def scarica_bytes(url):
     req = urllib.request.Request(url, headers={
@@ -24,7 +25,7 @@ def identifica_categoria(testo):
     return "Altri Tabacchi"
 
 def main():
-    print("Connessione alla pagina I prezzi al pubblico ADM...")
+    print("Connessione a: " + URL_PAGINA_ADM)
     html = scarica_bytes(URL_PAGINA_ADM).decode('utf-8', errors='ignore')
 
     links = re.findall(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', html, re.IGNORECASE | re.DOTALL)
@@ -38,14 +39,14 @@ def main():
         if "archivio" in href.lower() or "provvedimenti" in href.lower():
             continue
 
-        url_pdf = href if href.startswith("http") else "https://adm.gov.it" + href
+        url_pdf = href if href.startswith("http") else BASE_ADM + href
         categoria = identifica_categoria(label)
-        print(f"Trovato link [{categoria}]: {label} -> {url_pdf}")
+        print(f"Trovato link [{categoria}]: {label}")
 
         try:
             dati_pdf = scarica_bytes(url_pdf)
             if not dati_pdf.startswith(b'%PDF'):
-                print(" -> Non è un PDF diretto, salto.")
+                print(" -> Non e un PDF diretto, salto.")
                 continue
 
             reader = PdfReader(io.BytesIO(dati_pdf))
@@ -55,7 +56,7 @@ def main():
                 testo = page.extract_text() or ""
                 righe = testo.splitlines()
                 if idx_p == 0:
-                    print(" -> Esempio prime righe PDF:", righe[:10])
+                    print(" -> Esempio prime righe PDF:", righe[:8])
 
                 for riga in righe:
                     riga = re.sub(r'\s+', ' ', riga).strip()
