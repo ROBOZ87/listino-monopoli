@@ -2,9 +2,8 @@ name: Aggiornamento Automatico Listino ADM
 
 on:
   schedule:
-    # Si avvia ogni notte alle 03:00 UTC automaticamente
     - cron: '0 3 * * *'
-  workflow_dispatch: # Ti permette anche di avviarlo a mano con un click
+  workflow_dispatch:
 
 jobs:
   aggiorna:
@@ -17,6 +16,9 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+
+      - name: Installa lettore PDF
+        run: pip install pypdf
 
       - name: Esegui aggiornamento da ADM
         run: python aggiorna_adm.py
