@@ -4,7 +4,7 @@ import io
 import json
 from pypdf import PdfReader
 
-BASE_ADM = "https://adm.gov.it"
+BASE_ADM = "https://www." + "adm.gov.it"
 URL_PAGINA_ADM = BASE_ADM + "/portale/monopoli/tabacchi/prezzi/prezzi_pubblico"
 
 def scarica_bytes(url):
