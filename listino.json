@@ -1,0 +1,50 @@
+[
+  {
+    "codiceAdm": "0012",
+    "categoria": "Sigarette",
+    "marca": "MARLBORO",
+    "modello": "GOLD",
+    "formato": "Astuccio 20 pz",
+    "prezzo": 6.50
+  },
+  {
+    "codiceAdm": "0044",
+    "categoria": "Sigarette",
+    "marca": "CAMEL",
+    "modello": "BLUE",
+    "formato": "Astuccio 20 pz",
+    "prezzo": 5.70
+  },
+  {
+    "codiceAdm": "2145",
+    "categoria": "Trinciati",
+    "marca": "PUEBLO",
+    "modello": "CLASSIC",
+    "formato": "Busta 30g",
+    "prezzo": 7.20
+  },
+  {
+    "codiceAdm": "3010",
+    "categoria": "Sigari",
+    "marca": "TOSCANO",
+    "modello": "CLASSICO",
+    "formato": "Astuccio 5 pz",
+    "prezzo": 6.00
+  },
+  {
+    "codiceAdm": "4501",
+    "categoria": "Tabacco Riscaldato",
+    "marca": "TEREA",
+    "modello": "AMBER",
+    "formato": "Astuccio 20 stick",
+    "prezzo": 5.50
+  },
+  {
+    "codiceAdm": "5102",
+    "categoria": "Sigaretti",
+    "marca": "CAFE CREME",
+    "modello": "BLUE",
+    "formato": "Scatola 10 pz",
+    "prezzo": 3.80
+  }
+]
