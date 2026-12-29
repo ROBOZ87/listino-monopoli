@@ -2952,6 +2952,14 @@
     "prezzo": 276.0
   },
   {
+    "codiceAdm": "18632",
+    "categoria": "Sigari",
+    "marca": "ALEC BRADLEY BLACK MARKET GORDO da 22 pezzi 2.",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 253.0
+  },
+  {
     "codiceAdm": "20347",
     "categoria": "Sigari",
     "marca": "ALEC BRADLEY BLACK MARKET GORDO da 24 pezzi 2.",
@@ -2966,14 +2974,6 @@
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
     "prezzo": 11.9
-  },
-  {
-    "codiceAdm": "18632",
-    "categoria": "Sigari",
-    "marca": "ALEC BRADLEY BLACK MARKET GORDO da 22 pezzi 2.",
-    "modello": "",
-    "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 253.0
   },
   {
     "codiceAdm": "20348",
@@ -2992,14 +2992,6 @@
     "prezzo": 8.4
   },
   {
-    "codiceAdm": "21439",
-    "categoria": "Sigari",
-    "marca": "ALEC BRADLEY BLACK MARKET ROBUSTO da 1 pezzo 1.",
-    "modello": "",
-    "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 9.9
-  },
-  {
     "codiceAdm": "20349",
     "categoria": "Sigari",
     "marca": "ALEC BRADLEY BLACK MARKET ROBUSTO da 24 pezzi 1.",
@@ -3008,12 +3000,28 @@
     "prezzo": 237.6
   },
   {
+    "codiceAdm": "21439",
+    "categoria": "Sigari",
+    "marca": "ALEC BRADLEY BLACK MARKET ROBUSTO da 1 pezzo 1.",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 9.9
+  },
+  {
     "codiceAdm": "21936",
     "categoria": "Sigari",
     "marca": "ALEC BRADLEY BLACK MARKET SHAMROCK TORO da 1 pezzo 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
     "prezzo": 13.5
+  },
+  {
+    "codiceAdm": "18631",
+    "categoria": "Sigari",
+    "marca": "ALEC BRADLEY BLACK MARKET TORO da 22 pezzi 2.",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 231.0
   },
   {
     "codiceAdm": "20350",
@@ -3030,14 +3038,6 @@
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
     "prezzo": 11.7
-  },
-  {
-    "codiceAdm": "18631",
-    "categoria": "Sigari",
-    "marca": "ALEC BRADLEY BLACK MARKET TORO da 22 pezzi 2.",
-    "modello": "",
-    "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 231.0
   },
   {
     "codiceAdm": "21935",
@@ -4720,20 +4720,20 @@
     "prezzo": 210.0
   },
   {
-    "codiceAdm": "21169",
-    "categoria": "Sigari",
-    "marca": "BALMORAL DOMINICAN SELECTION CORONA da 5 pezzi",
-    "modello": "",
-    "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 14.2
-  },
-  {
     "codiceAdm": "448",
     "categoria": "Sigari",
     "marca": "BALMORAL DOMINICAN SELECTION CORONA da 1 pezzo",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
     "prezzo": 2.7
+  },
+  {
+    "codiceAdm": "21169",
+    "categoria": "Sigari",
+    "marca": "BALMORAL DOMINICAN SELECTION CORONA da 5 pezzi",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 14.2
   },
   {
     "codiceAdm": "412",
@@ -4760,20 +4760,20 @@
     "prezzo": 2.2
   },
   {
-    "codiceAdm": "21170",
-    "categoria": "Sigari",
-    "marca": "BALMORAL DOMINICAN SELECTION SMALL PANATELA da 5 pezzi",
-    "modello": "",
-    "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 11.7
-  },
-  {
     "codiceAdm": "568",
     "categoria": "Sigari",
     "marca": "BALMORAL DOMINICAN SELECTION SMALL PANATELA da 1 pezzo",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
     "prezzo": 2.2
+  },
+  {
+    "codiceAdm": "21170",
+    "categoria": "Sigari",
+    "marca": "BALMORAL DOMINICAN SELECTION SMALL PANATELA da 5 pezzi",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 11.7
   },
   {
     "codiceAdm": "21061",
@@ -7224,20 +7224,20 @@
     "prezzo": 124.0
   },
   {
-    "codiceAdm": "20472",
-    "categoria": "Sigari",
-    "marca": "CICERO XXL TORPEDO CONNECTICUT da 20 pezzi 1.",
-    "modello": "",
-    "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 126.0
-  },
-  {
     "codiceAdm": "18326",
     "categoria": "Sigari",
     "marca": "CICERO XXL TORPEDO CONNECTICUT da 1 pezzo 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
     "prezzo": 5.4
+  },
+  {
+    "codiceAdm": "20472",
+    "categoria": "Sigari",
+    "marca": "CICERO XXL TORPEDO CONNECTICUT da 20 pezzi 1.",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 126.0
   },
   {
     "codiceAdm": "19067",
@@ -7318,6 +7318,14 @@
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
     "prezzo": 300.0
+  },
+  {
+    "codiceAdm": "22110",
+    "categoria": "Sigari",
+    "marca": "CLE CONNECTICUT ROBUSTO 50X5 da 20 pezzi",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 13.0
   },
   {
     "codiceAdm": "21382",
@@ -8896,6 +8904,14 @@
     "prezzo": 86.1
   },
   {
+    "codiceAdm": "22114",
+    "categoria": "Sigari",
+    "marca": "DAVIDOFF VOYAGER PRIMEROS 6 da 6 pezzi 1.",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 34.5
+  },
+  {
     "codiceAdm": "22091",
     "categoria": "Sigari",
     "marca": "DAVIDOFF VOYAGER'S SELECTION GRAN ROBUSTO 8 da 8 pezzi 7.",
@@ -9974,6 +9990,14 @@
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
     "prezzo": 185.0
+  },
+  {
+    "codiceAdm": "22109",
+    "categoria": "Sigari",
+    "marca": "EIROA CLASSIC ROBUSTO 50X5 da 20 pezzi",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 13.0
   },
   {
     "codiceAdm": "20372",
@@ -15168,6 +15192,30 @@
     "prezzo": 236.0
   },
   {
+    "codiceAdm": "22113",
+    "categoria": "Sigari",
+    "marca": "LAS VILLAS 1939 SELECTION BY THE BOOK da 20 pezzi 3.",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 350.0
+  },
+  {
+    "codiceAdm": "22112",
+    "categoria": "Sigari",
+    "marca": "LAS VILLAS GRAN TORO da 20 pezzi 3.",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 300.0
+  },
+  {
+    "codiceAdm": "22111",
+    "categoria": "Sigari",
+    "marca": "LAS VILLAS ROBUSTO da 20 pezzi 2.",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 280.0
+  },
+  {
     "codiceAdm": "20603",
     "categoria": "Sigari",
     "marca": "LAST RITES PETITE LANCERO da 20 pezzi 3.",
@@ -19440,6 +19488,30 @@
     "prezzo": 57.5
   },
   {
+    "codiceAdm": "22120",
+    "categoria": "Sigari",
+    "marca": "PDR VLR CHURCHILL CONNECTICUT da 15 pezzi 1.",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 75.0
+  },
+  {
+    "codiceAdm": "22118",
+    "categoria": "Sigari",
+    "marca": "PDR VLR ROBUSTO CONNECTICUT da 15 pezzi",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 60.0
+  },
+  {
+    "codiceAdm": "22119",
+    "categoria": "Sigari",
+    "marca": "PDR VLR TORO CONNECTICUT da 15 pezzi",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 67.5
+  },
+  {
     "codiceAdm": "160",
     "categoria": "Sigari",
     "marca": "45 PEDRONI CLASSICO da 5 pezzi ,00",
@@ -20058,7 +20130,7 @@
   {
     "codiceAdm": "20070",
     "categoria": "Sigari",
-    "marca": "PLASENCIA RESERVA 1898 SAMPLER da 5 pezzi 1.",
+    "marca": "PLASENCIA RESERVA 1898 SAMPLER JJ 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
     "prezzo": 48.0
@@ -24712,6 +24784,14 @@
     "prezzo": 20.0
   },
   {
+    "codiceAdm": "22115",
+    "categoria": "Sigari",
+    "marca": "VALENTINO SIESTO NERO BLACK 54X5 da 1 pezzo 4.",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 20.5
+  },
+  {
     "codiceAdm": "21996",
     "categoria": "Sigari",
     "marca": "VALENTINO SIESTO NERO BLACK N°2 ROBUSTO 50X5 da 10 pezzi 3.",
@@ -25056,6 +25136,14 @@
     "prezzo": 177.5
   },
   {
+    "codiceAdm": "22117",
+    "categoria": "Sigari",
+    "marca": "VEGAFINA NICARAGUA SHORT da 10 pezzi",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 48.0
+  },
+  {
     "codiceAdm": "19955",
     "categoria": "Sigari",
     "marca": "VEGAFINA NICARAGUA VULCANO da 25 pezzi 1.",
@@ -25190,6 +25278,14 @@
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
     "prezzo": 82.0
+  },
+  {
+    "codiceAdm": "22116",
+    "categoria": "Sigari",
+    "marca": "VEGAFINA VF 44S 1998 da 10 pezzi 1.",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 63.0
   },
   {
     "codiceAdm": "21216",
