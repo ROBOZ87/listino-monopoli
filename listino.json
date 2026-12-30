@@ -565,7 +565,7 @@
     "marca": "CORSET LILAS astuccio da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.7
+    "prezzo": 5.8
   },
   {
     "codiceAdm": "2661",
@@ -573,7 +573,7 @@
     "marca": "CORSET MARINE astuccio da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.7
+    "prezzo": 5.8
   },
   {
     "codiceAdm": "3588",
@@ -589,7 +589,7 @@
     "marca": "CORSET PINK astuccio da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.7
+    "prezzo": 5.8
   },
   {
     "codiceAdm": "20112",
@@ -597,7 +597,7 @@
     "marca": "CORSET WHITE astuccio da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.7
+    "prezzo": 5.8
   },
   {
     "codiceAdm": "3838",
@@ -2029,7 +2029,7 @@
     "marca": "THE KING BLUE astuccio da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.2
+    "prezzo": 5.3
   },
   {
     "codiceAdm": "3176",
@@ -2037,7 +2037,7 @@
     "marca": "THE KING BLUE 100'S astuccio da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.2
+    "prezzo": 5.3
   },
   {
     "codiceAdm": "3184",
@@ -2045,7 +2045,7 @@
     "marca": "THE KING RED astuccio da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.2
+    "prezzo": 5.3
   },
   {
     "codiceAdm": "3178",
@@ -2053,7 +2053,7 @@
     "marca": "THE KING RED 100'S astuccio da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.2
+    "prezzo": 5.3
   },
   {
     "codiceAdm": "3534",
@@ -2061,7 +2061,7 @@
     "marca": "THE KING SILVER astuccio da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.2
+    "prezzo": 5.3
   },
   {
     "codiceAdm": "3535",
@@ -2069,7 +2069,7 @@
     "marca": "THE KING SILVER 100'S astuccio da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.2
+    "prezzo": 5.3
   },
   {
     "codiceAdm": "3748",
@@ -2077,7 +2077,7 @@
     "marca": "THE KING SSL BLUE astuccio da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.3
+    "prezzo": 5.4
   },
   {
     "codiceAdm": "21120",
@@ -2085,7 +2085,7 @@
     "marca": "THE KING SSL STORM astuccio da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.4
+    "prezzo": 5.5
   },
   {
     "codiceAdm": "3747",
@@ -2093,7 +2093,7 @@
     "marca": "THE KING SSL WHITE astuccio da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.3
+    "prezzo": 5.4
   },
   {
     "codiceAdm": "21259",
@@ -2101,7 +2101,7 @@
     "marca": "THE KING STORM astuccio da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.4
+    "prezzo": 5.5
   },
   {
     "codiceAdm": "3678",
@@ -2109,7 +2109,7 @@
     "marca": "THE KING STORM 100'S astuccio da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.4
+    "prezzo": 5.5
   },
   {
     "codiceAdm": "20866",
@@ -3293,7 +3293,7 @@
     "marca": "ALIADOS E.P. CARRILLO CHURCHILL da 20 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 320.0
+    "prezzo": 324.0
   },
   {
     "codiceAdm": "20543",
@@ -3301,7 +3301,7 @@
     "marca": "ALIADOS E.P. CARRILLO REGORDO da 20 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 330.0
+    "prezzo": 334.0
   },
   {
     "codiceAdm": "20544",
@@ -3309,7 +3309,7 @@
     "marca": "ALIADOS E.P. CARRILLO ROBUSTO da 20 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 280.0
+    "prezzo": 284.0
   },
   {
     "codiceAdm": "20545",
@@ -3317,7 +3317,7 @@
     "marca": "ALIADOS E.P. CARRILLO TORO da 20 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 300.0
+    "prezzo": 304.0
   },
   {
     "codiceAdm": "20546",
@@ -3325,7 +3325,7 @@
     "marca": "ALIADOS E.P. CARRILLO TORPEDO da 20 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 310.0
+    "prezzo": 314.0
   },
   {
     "codiceAdm": "20547",
@@ -3333,7 +3333,7 @@
     "marca": "ALIADOS ORIGINAL CHURCHILL da 20 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 220.0
+    "prezzo": 224.0
   },
   {
     "codiceAdm": "20548",
@@ -3341,7 +3341,7 @@
     "marca": "ALIADOS ORIGINAL REGORDO da 20 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 230.0
+    "prezzo": 234.0
   },
   {
     "codiceAdm": "20549",
@@ -3349,7 +3349,7 @@
     "marca": "ALIADOS ORIGINAL ROBUSTO da 20 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 180.0
+    "prezzo": 184.0
   },
   {
     "codiceAdm": "20550",
@@ -3357,7 +3357,7 @@
     "marca": "ALIADOS ORIGINAL TORO da 20 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 200.0
+    "prezzo": 204.0
   },
   {
     "codiceAdm": "20551",
@@ -3365,7 +3365,7 @@
     "marca": "ALIADOS ORIGINAL TORPEDO da 20 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 210.0
+    "prezzo": 214.0
   },
   {
     "codiceAdm": "20666",
@@ -5141,7 +5141,7 @@
     "marca": "BOLIVAR BELICOSOS FINOS da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 537.5
+    "prezzo": 562.5
   },
   {
     "codiceAdm": "20566",
@@ -5149,7 +5149,7 @@
     "marca": "BOLIVAR BELICOSOS FINOS da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 537.5
+    "prezzo": 562.5
   },
   {
     "codiceAdm": "19964",
@@ -5165,7 +5165,7 @@
     "marca": "BOLIVAR CORONAS JUNIOR da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 262.5
+    "prezzo": 275.0
   },
   {
     "codiceAdm": "18754",
@@ -5173,15 +5173,15 @@
     "marca": "BOLIVAR LIBERTADOR da 10 pezzi 6.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 330.0
+    "prezzo": 340.0
   },
   {
     "codiceAdm": "20729",
     "categoria": "Sigari",
-    "marca": "BOLIVAR NEW GOLD MEDAL da 10 pezzi 5.",
+    "marca": "BOLIVAR NEW GOLD MEDAL da 10 pezzi 6.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 297.0
+    "prezzo": 306.0
   },
   {
     "codiceAdm": "18781",
@@ -5189,7 +5189,7 @@
     "marca": "BOLIVAR PETIT CORONAS da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 300.0
+    "prezzo": 310.0
   },
   {
     "codiceAdm": "21105",
@@ -5205,7 +5205,7 @@
     "marca": "BOLIVAR ROYAL CORONAS da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 412.5
+    "prezzo": 425.0
   },
   {
     "codiceAdm": "21041",
@@ -5213,7 +5213,7 @@
     "marca": "BOLIVAR ROYAL CORONAS TUBOS da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 200.0
+    "prezzo": 210.0
   },
   {
     "codiceAdm": "19190",
@@ -6341,7 +6341,7 @@
     "marca": "CAPITOL CASINO da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 110.0
+    "prezzo": 113.0
   },
   {
     "codiceAdm": "20641",
@@ -6349,7 +6349,7 @@
     "marca": "CAPITOL GALA da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 120.0
+    "prezzo": 124.0
   },
   {
     "codiceAdm": "20639",
@@ -6357,7 +6357,7 @@
     "marca": "CAPITOL JACK da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 100.0
+    "prezzo": 103.0
   },
   {
     "codiceAdm": "21447",
@@ -6365,7 +6365,7 @@
     "marca": "CAPITOL SWING da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 90.0
+    "prezzo": 93.0
   },
   {
     "codiceAdm": "17741",
@@ -6389,7 +6389,7 @@
     "marca": "CASA DE GARCÌA BELICOSO CONNECTICUT BUNDLE da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 34.0
+    "prezzo": 35.0
   },
   {
     "codiceAdm": "18541",
@@ -6397,7 +6397,7 @@
     "marca": "CASA DE GARCÌA ROBUSTO CONNECTICUT BUNDLE da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 33.0
+    "prezzo": 34.0
   },
   {
     "codiceAdm": "18693",
@@ -6405,7 +6405,7 @@
     "marca": "CASA DE GARCIA SHORT ROBUSTO da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 30.0
+    "prezzo": 31.0
   },
   {
     "codiceAdm": "21726",
@@ -6413,7 +6413,7 @@
     "marca": "CASA DE GARCIA TORO da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 34.0
+    "prezzo": 35.0
   },
   {
     "codiceAdm": "19748",
@@ -7418,18 +7418,10 @@
   {
     "codiceAdm": "20473",
     "categoria": "Sigari",
-    "marca": "COHIBA 55 ANNIVERSARIO da 10 pezzi 68. 3.",
+    "marca": "COHIBA 55 ANNIVERSARIO da 10 pezzi 69. 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 403.0
-  },
-  {
-    "codiceAdm": "20961",
-    "categoria": "Sigari",
-    "marca": "COHIBA AMBAR da 10 pezzi 19.",
-    "modello": "",
-    "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 950.0
+    "prezzo": 450.0
   },
   {
     "codiceAdm": "21824",
@@ -7482,18 +7474,18 @@
   {
     "codiceAdm": "16360",
     "categoria": "Sigari",
-    "marca": "COHIBA CORONAS ESPECIALES da 25 pezzi 13. 1.",
+    "marca": "COHIBA CORONAS ESPECIALES da 25 pezzi 14. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 675.0
+    "prezzo": 750.0
   },
   {
     "codiceAdm": "17362",
     "categoria": "Sigari",
-    "marca": "COHIBA ESPLENDIDOS da 25 pezzi 25. 3.",
+    "marca": "COHIBA ESPLENDIDOS da 25 pezzi 26. 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 200.0
+    "prezzo": 300.0
   },
   {
     "codiceAdm": "21445",
@@ -7514,26 +7506,26 @@
   {
     "codiceAdm": "18027",
     "categoria": "Sigari",
-    "marca": "COHIBA GENIOS da 10 pezzi 20. 1.",
+    "marca": "COHIBA GENIOS da 10 pezzi 21. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 20.0
+    "prezzo": 50.0
   },
   {
     "codiceAdm": "20760",
     "categoria": "Sigari",
-    "marca": "COHIBA GENIOS da 25 pezzi 20. 2.",
+    "marca": "COHIBA GENIOS da 25 pezzi 21. 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 550.0
+    "prezzo": 625.0
   },
   {
     "codiceAdm": "16361",
     "categoria": "Sigari",
-    "marca": "COHIBA LANCEROS da 25 pezzi 19. 2.",
+    "marca": "COHIBA LANCEROS da 25 pezzi 20. 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 450.0
+    "prezzo": 500.0
   },
   {
     "codiceAdm": "18024",
@@ -7541,7 +7533,7 @@
     "marca": "COHIBA MAGICOS da 10 pezzi 18.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 900.0
+    "prezzo": 930.0
   },
   {
     "codiceAdm": "20246",
@@ -7549,7 +7541,7 @@
     "marca": "COHIBA MAGICOS da 25 pezzi 18. 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 250.0
+    "prezzo": 325.0
   },
   {
     "codiceAdm": "19140",
@@ -7557,7 +7549,7 @@
     "marca": "COHIBA MEDIO SIGLO da 25 pezzi 13. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 675.0
+    "prezzo": 725.0
   },
   {
     "codiceAdm": "19189",
@@ -7565,7 +7557,7 @@
     "marca": "COHIBA MEDIO SIGLO TUBOS da 1 pezzo 14.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 70.0
+    "prezzo": 73.0
   },
   {
     "codiceAdm": "20474",
@@ -7573,55 +7565,55 @@
     "marca": "COHIBA MEDIO SIGLO TUBOS da 3 pezzi 14.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 210.0
+    "prezzo": 219.0
   },
   {
     "codiceAdm": "19899",
     "categoria": "Sigari",
-    "marca": "COHIBA NOVEDOSOS da 25 pezzi 45. 5.",
+    "marca": "COHIBA NOVEDOSOS da 25 pezzi 46. 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 625.0
+    "prezzo": 750.0
   },
   {
     "codiceAdm": "18571",
     "categoria": "Sigari",
-    "marca": "COHIBA PIRAMIDES EXTRA da 10 pezzi 25. 1.",
+    "marca": "COHIBA PIRAMIDES EXTRA da 10 pezzi 26. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 280.0
+    "prezzo": 330.0
   },
   {
     "codiceAdm": "18543",
     "categoria": "Sigari",
-    "marca": "COHIBA PIRAMIDES EXTRA TUBOS da 1 pezzo 27.",
+    "marca": "COHIBA PIRAMIDES EXTRA TUBOS da 1 pezzo 28.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 135.0
+    "prezzo": 140.0
   },
   {
     "codiceAdm": "20475",
     "categoria": "Sigari",
-    "marca": "COHIBA PIRAMIDES EXTRA TUBOS da 3 pezzi 27.",
+    "marca": "COHIBA PIRAMIDES EXTRA TUBOS da 3 pezzi 28.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 405.0
+    "prezzo": 420.0
   },
   {
     "codiceAdm": "15512",
     "categoria": "Sigari",
-    "marca": "COHIBA ROBUSTOS da 25 pezzi 16. 2.",
+    "marca": "COHIBA ROBUSTOS da 25 pezzi 17. 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 50.0
+    "prezzo": 125.0
   },
   {
     "codiceAdm": "17336",
     "categoria": "Sigari",
-    "marca": "COHIBA ROBUSTOS da 3 pezzi 16.",
+    "marca": "COHIBA ROBUSTOS da 3 pezzi 17.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 246.0
+    "prezzo": 255.0
   },
   {
     "codiceAdm": "19617",
@@ -7637,7 +7629,7 @@
     "marca": "COHIBA ROBUSTOS TUBOS da 1 pezzo 19.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 95.0
+    "prezzo": 98.0
   },
   {
     "codiceAdm": "20476",
@@ -7645,7 +7637,7 @@
     "marca": "COHIBA ROBUSTOS TUBOS da 3 pezzi 19.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 285.0
+    "prezzo": 294.0
   },
   {
     "codiceAdm": "18022",
@@ -7653,7 +7645,7 @@
     "marca": "COHIBA SECRETOS da 25 pezzi 8. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 50.0
+    "prezzo": 100.0
   },
   {
     "codiceAdm": "18023",
@@ -7661,15 +7653,15 @@
     "marca": "COHIBA SECRETOS da 10 pezzi 8.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 420.0
+    "prezzo": 440.0
   },
   {
-    "codiceAdm": "200",
+    "codiceAdm": "600",
     "categoria": "Sigari",
     "marca": "24 COHIBA SIGLO I da 25 pezzi 7.,00",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 900.0
+    "prezzo": 950.0
   },
   {
     "codiceAdm": "16587",
@@ -7677,7 +7669,7 @@
     "marca": "COHIBA SIGLO I da 5 pezzi 7.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 180.0
+    "prezzo": 190.0
   },
   {
     "codiceAdm": "18203",
@@ -7685,7 +7677,7 @@
     "marca": "COHIBA SIGLO I TUBOS da 1 pezzo 8.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 40.0
+    "prezzo": 42.0
   },
   {
     "codiceAdm": "20477",
@@ -7693,7 +7685,7 @@
     "marca": "COHIBA SIGLO I TUBOS da 3 pezzi 8.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 120.0
+    "prezzo": 126.0
   },
   {
     "codiceAdm": "16370",
@@ -7701,7 +7693,7 @@
     "marca": "COHIBA SIGLO II da 25 pezzi 8. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 25.0
+    "prezzo": 75.0
   },
   {
     "codiceAdm": "19877",
@@ -7709,23 +7701,23 @@
     "marca": "COHIBA SIGLO II da 5 pezzi 8.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 205.0
+    "prezzo": 215.0
   },
   {
     "codiceAdm": "17903",
     "categoria": "Sigari",
-    "marca": "COHIBA SIGLO II TUBOS da 1 pezzo 8.",
+    "marca": "COHIBA SIGLO II TUBOS da 1 pezzo 9.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 44.0
+    "prezzo": 46.0
   },
   {
     "codiceAdm": "20478",
     "categoria": "Sigari",
-    "marca": "COHIBA SIGLO II TUBOS da 3 pezzi 8.",
+    "marca": "COHIBA SIGLO II TUBOS da 3 pezzi 9.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 132.0
+    "prezzo": 138.0
   },
   {
     "codiceAdm": "19900",
@@ -7733,7 +7725,7 @@
     "marca": "COHIBA SIGLO III da 5 pezzi 12.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 310.0
+    "prezzo": 320.0
   },
   {
     "codiceAdm": "18204",
@@ -7741,7 +7733,7 @@
     "marca": "COHIBA SIGLO III TUBOS da 1 pezzo 15.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 75.0
+    "prezzo": 78.0
   },
   {
     "codiceAdm": "20479",
@@ -7749,31 +7741,31 @@
     "marca": "COHIBA SIGLO III TUBOS da 3 pezzi 15.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 225.0
+    "prezzo": 234.0
   },
   {
     "codiceAdm": "19878",
     "categoria": "Sigari",
-    "marca": "COHIBA SIGLO IV da 5 pezzi 13.",
+    "marca": "COHIBA SIGLO IV da 5 pezzi 14.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 340.0
+    "prezzo": 350.0
   },
   {
     "codiceAdm": "20761",
     "categoria": "Sigari",
-    "marca": "COHIBA SIGLO IV da 25 pezzi 13. 1.",
+    "marca": "COHIBA SIGLO IV da 25 pezzi 14. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 700.0
+    "prezzo": 750.0
   },
   {
     "codiceAdm": "18181",
     "categoria": "Sigari",
-    "marca": "COHIBA SIGLO IV TUBOS da 1 pezzo 16.",
+    "marca": "COHIBA SIGLO IV TUBOS da 1 pezzo 17.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 82.0
+    "prezzo": 85.0
   },
   {
     "codiceAdm": "20480",
@@ -7786,10 +7778,10 @@
   {
     "codiceAdm": "20762",
     "categoria": "Sigari",
-    "marca": "COHIBA SIGLO V da 25 pezzi 17. 2.",
+    "marca": "COHIBA SIGLO V da 25 pezzi 18. 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 225.0
+    "prezzo": 300.0
   },
   {
     "codiceAdm": "18182",
@@ -7797,7 +7789,7 @@
     "marca": "COHIBA SIGLO V TUBOS da 1 pezzo 20.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 100.0
+    "prezzo": 103.0
   },
   {
     "codiceAdm": "20481",
@@ -7805,39 +7797,39 @@
     "marca": "COHIBA SIGLO V TUBOS da 3 pezzi 20.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 300.0
+    "prezzo": 309.0
   },
   {
     "codiceAdm": "17280",
     "categoria": "Sigari",
-    "marca": "COHIBA SIGLO VI da 25 pezzi 21. 2.",
+    "marca": "COHIBA SIGLO VI da 25 pezzi 22. 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 700.0
+    "prezzo": 800.0
   },
   {
     "codiceAdm": "17432",
     "categoria": "Sigari",
-    "marca": "COHIBA SIGLO VI da 10 pezzi 21. 1.",
+    "marca": "COHIBA SIGLO VI da 10 pezzi 22. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 80.0
+    "prezzo": 120.0
   },
   {
     "codiceAdm": "18113",
     "categoria": "Sigari",
-    "marca": "COHIBA SIGLO VI TUBOS da 1 pezzo 23.",
+    "marca": "COHIBA SIGLO VI TUBOS da 1 pezzo 24.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 118.0
+    "prezzo": 122.0
   },
   {
     "codiceAdm": "20482",
     "categoria": "Sigari",
-    "marca": "COHIBA SIGLO VI TUBOS da 3 pezzi 23.",
+    "marca": "COHIBA SIGLO VI TUBOS da 3 pezzi 24.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 354.0
+    "prezzo": 366.0
   },
   {
     "codiceAdm": "20763",
@@ -7949,7 +7941,7 @@
     "marca": "CUABA DISTINGUIDOS da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 230.0
+    "prezzo": 240.0
   },
   {
     "codiceAdm": "15513",
@@ -7957,7 +7949,7 @@
     "marca": "CUABA DIVINOS da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 250.0
+    "prezzo": 262.5
   },
   {
     "codiceAdm": "19816",
@@ -7965,7 +7957,7 @@
     "marca": "CUABA EXCLUSIVOS da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 425.0
+    "prezzo": 437.5
   },
   {
     "codiceAdm": "17364",
@@ -7973,7 +7965,7 @@
     "marca": "CUABA SALOMONES da 10 pezzi 6.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 330.0
+    "prezzo": 340.0
   },
   {
     "codiceAdm": "15477",
@@ -7981,7 +7973,7 @@
     "marca": "CUABA TRADICIONALES da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 300.0
+    "prezzo": 312.5
   },
   {
     "codiceAdm": "20835",
@@ -9325,15 +9317,15 @@
     "marca": "DIPLOMATICOS CANCILLERES da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 312.5
+    "prezzo": 325.0
   },
   {
     "codiceAdm": "21503",
     "categoria": "Sigari",
-    "marca": "DIPLOMATICOS LEGENDARIOS da 10 pezzi 6.",
+    "marca": "DIPLOMATICOS LEGENDARIOS da 10 pezzi 7.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 330.0
+    "prezzo": 360.0
   },
   {
     "codiceAdm": "19854",
@@ -9341,7 +9333,7 @@
     "marca": "DIPLOMATICOS No. 2 da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 500.0
+    "prezzo": 525.0
   },
   {
     "codiceAdm": "21008",
@@ -10189,7 +10181,7 @@
     "marca": "EL REY DEL MUNDO CHOIX SUPREME da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 375.0
+    "prezzo": 387.5
   },
   {
     "codiceAdm": "22026",
@@ -10741,7 +10733,7 @@
     "marca": "FLOR DE COPAN BELICOSO da 20 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 170.0
+    "prezzo": 176.0
   },
   {
     "codiceAdm": "20175",
@@ -10749,7 +10741,7 @@
     "marca": "FLOR DE COPAN GORDITO da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 81.0
+    "prezzo": 82.0
   },
   {
     "codiceAdm": "20594",
@@ -10805,7 +10797,7 @@
     "marca": "FLOR DE COPAN SHORT ROBUSTO da 20 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 142.0
+    "prezzo": 146.0
   },
   {
     "codiceAdm": "21448",
@@ -10853,7 +10845,7 @@
     "marca": "FLOR DE OLIVA NICARAGUA CABINET EDITION MADURO ROBUSTO 25 da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 147.5
+    "prezzo": 150.0
   },
   {
     "codiceAdm": "21549",
@@ -10861,7 +10853,7 @@
     "marca": "FLOR DE OLIVA NICARAGUA CABINET EDITION MADURO TORPEDO 25 da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 157.5
+    "prezzo": 160.0
   },
   {
     "codiceAdm": "21546",
@@ -10869,7 +10861,7 @@
     "marca": "FLOR DE OLIVA NICARAGUA CABINET EDITION ORIGINAL ROBUSTO 25 da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 137.5
+    "prezzo": 140.0
   },
   {
     "codiceAdm": "21547",
@@ -10877,7 +10869,7 @@
     "marca": "FLOR DE OLIVA NICARAGUA CABINET EDITION ORIGINAL TORPEDO 25 da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 147.5
+    "prezzo": 150.0
   },
   {
     "codiceAdm": "21749",
@@ -11045,7 +11037,7 @@
     "marca": "FONSECA DELICIAS da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 150.0
+    "prezzo": 155.0
   },
   {
     "codiceAdm": "15475",
@@ -11053,7 +11045,7 @@
     "marca": "FONSECA KDT CADETES da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 150.0
+    "prezzo": 155.0
   },
   {
     "codiceAdm": "21655",
@@ -12213,7 +12205,7 @@
     "marca": "H. UPMANN CONNOISSEUR No. 1 da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 437.5
+    "prezzo": 450.0
   },
   {
     "codiceAdm": "18676",
@@ -12226,10 +12218,10 @@
   {
     "codiceAdm": "19431",
     "categoria": "Sigari",
-    "marca": "H. UPMANN CONNOSSIEUR B da 25 pezzi 4.",
+    "marca": "H. UPMANN CONNOSSIEUR B da 25 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 612.5
+    "prezzo": 650.0
   },
   {
     "codiceAdm": "19960",
@@ -12237,23 +12229,23 @@
     "marca": "H. UPMANN CONNOSSIEUR N. 2 da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 510.0
+    "prezzo": 525.0
   },
   {
     "codiceAdm": "16822",
     "categoria": "Sigari",
-    "marca": "H. UPMANN CORONAS JUNIOR da 1 pezzo 1.",
+    "marca": "H. UPMANN CORONAS JUNIOR da 1 pezzo 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 9.8
+    "prezzo": 10.5
   },
   {
     "codiceAdm": "21043",
     "categoria": "Sigari",
-    "marca": "H. UPMANN CORONAS JUNIOR da 25 pezzi 1.",
+    "marca": "H. UPMANN CORONAS JUNIOR da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 245.0
+    "prezzo": 262.5
   },
   {
     "codiceAdm": "21625",
@@ -12261,15 +12253,15 @@
     "marca": "H. UPMANN CORONAS MAJOR da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 282.5
+    "prezzo": 300.0
   },
   {
     "codiceAdm": "18430",
     "categoria": "Sigari",
-    "marca": "H. UPMANN HALF CORONA da 5 pezzi 1.",
+    "marca": "H. UPMANN HALF CORONA da 5 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 47.5
+    "prezzo": 50.0
   },
   {
     "codiceAdm": "18467",
@@ -12277,7 +12269,7 @@
     "marca": "H. UPMANN HALF CORONA 25 SIGARI da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 200.0
+    "prezzo": 212.5
   },
   {
     "codiceAdm": "19356",
@@ -12285,7 +12277,7 @@
     "marca": "H. UPMANN HALF CORONA CELLO da 1 pezzo",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 4.4
+    "prezzo": 4.8
   },
   {
     "codiceAdm": "21142",
@@ -12293,7 +12285,7 @@
     "marca": "H. UPMANN HALF CORONA CELLO da 25 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 110.0
+    "prezzo": 115.0
   },
   {
     "codiceAdm": "16823",
@@ -12301,7 +12293,7 @@
     "marca": "H. UPMANN MAGNUM 46 da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 500.0
+    "prezzo": 515.0
   },
   {
     "codiceAdm": "18117",
@@ -12314,18 +12306,18 @@
   {
     "codiceAdm": "20483",
     "categoria": "Sigari",
-    "marca": "H. UPMANN MAGNUM 46 TUBOS da 3 pezzi 4.",
+    "marca": "H. UPMANN MAGNUM 46 TUBOS da 3 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 72.0
+    "prezzo": 75.0
   },
   {
     "codiceAdm": "20764",
     "categoria": "Sigari",
-    "marca": "H. UPMANN MAGNUM 50 da 10 pezzi 4.",
+    "marca": "H. UPMANN MAGNUM 50 da 10 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 240.0
+    "prezzo": 250.0
   },
   {
     "codiceAdm": "21763",
@@ -12341,7 +12333,7 @@
     "marca": "H. UPMANN MAGNUM 50 TUBOS da 3 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 84.0
+    "prezzo": 87.0
   },
   {
     "codiceAdm": "19167",
@@ -12349,7 +12341,7 @@
     "marca": "H. UPMANN MAGNUM 54 da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 200.0
+    "prezzo": 206.0
   },
   {
     "codiceAdm": "19170",
@@ -12357,7 +12349,7 @@
     "marca": "H. UPMANN MAGNUM 54 da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 500.0
+    "prezzo": 515.0
   },
   {
     "codiceAdm": "19357",
@@ -12365,7 +12357,7 @@
     "marca": "H. UPMANN MAGNUM 54 CELLO da 1 pezzo 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 11.3
+    "prezzo": 11.9
   },
   {
     "codiceAdm": "21143",
@@ -12373,23 +12365,23 @@
     "marca": "H. UPMANN MAGNUM 54 CELLO da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 113.0
+    "prezzo": 119.0
   },
   {
     "codiceAdm": "19187",
     "categoria": "Sigari",
-    "marca": "H. UPMANN MAGNUM 54 TUBOS da 1 pezzo 4.",
+    "marca": "H. UPMANN MAGNUM 54 TUBOS da 1 pezzo 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 24.0
+    "prezzo": 25.0
   },
   {
     "codiceAdm": "20484",
     "categoria": "Sigari",
-    "marca": "H. UPMANN MAGNUM 54 TUBOS da 3 pezzi 4.",
+    "marca": "H. UPMANN MAGNUM 54 TUBOS da 3 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 72.0
+    "prezzo": 75.0
   },
   {
     "codiceAdm": "21685",
@@ -12405,7 +12397,7 @@
     "marca": "H. UPMANN MAJESTIC da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 212.5
+    "prezzo": 220.0
   },
   {
     "codiceAdm": "18393",
@@ -12413,7 +12405,7 @@
     "marca": "H. UPMANN NOELLAS da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 512.5
+    "prezzo": 550.0
   },
   {
     "codiceAdm": "16824",
@@ -12421,7 +12413,7 @@
     "marca": "H. UPMANN REGALIAS da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 225.0
+    "prezzo": 235.0
   },
   {
     "codiceAdm": "19907",
@@ -12429,7 +12421,7 @@
     "marca": "H. UPMANN REGALIAS LINEA RETRO' da 5 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 75.0
+    "prezzo": 77.5
   },
   {
     "codiceAdm": "18468",
@@ -12437,7 +12429,15 @@
     "marca": "H. UPMANN ROYAL ROBUSTO da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 226.0
+    "prezzo": 235.0
+  },
+  {
+    "codiceAdm": "15505",
+    "categoria": "Sigari",
+    "marca": "H. UPMANN SIR WINSTON da 25 pezzi 8. 1.",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 50.0
   },
   {
     "codiceAdm": "19881",
@@ -12445,15 +12445,15 @@
     "marca": "H. UPMANN UPMANN No. 2 da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 562.5
+    "prezzo": 587.5
   },
   {
     "codiceAdm": "20176",
     "categoria": "Sigari",
-    "marca": "H.UPMANN MAGNUM 50 da 25 pezzi 4.",
+    "marca": "H.UPMANN MAGNUM 50 da 25 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 600.0
+    "prezzo": 625.0
   },
   {
     "codiceAdm": "21881",
@@ -12509,7 +12509,7 @@
     "marca": "HENRY CLAY WAR HAWK CHURCHILL da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 315.0
+    "prezzo": 325.0
   },
   {
     "codiceAdm": "21375",
@@ -12517,7 +12517,7 @@
     "marca": "HENRY CLAY WAR HAWK COMBO da 50 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 474.0
+    "prezzo": 489.0
   },
   {
     "codiceAdm": "21290",
@@ -12525,7 +12525,7 @@
     "marca": "HENRY CLAY WAR HAWK CORONA da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 182.5
+    "prezzo": 187.5
   },
   {
     "codiceAdm": "21291",
@@ -12533,7 +12533,7 @@
     "marca": "HENRY CLAY WAR HAWK LONSDALE da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 227.5
+    "prezzo": 235.0
   },
   {
     "codiceAdm": "21292",
@@ -12541,7 +12541,7 @@
     "marca": "HENRY CLAY WAR HAWK MAGNUM da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 295.0
+    "prezzo": 305.0
   },
   {
     "codiceAdm": "21293",
@@ -12549,7 +12549,7 @@
     "marca": "HENRY CLAY WAR HAWK ROBUSTO da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 217.5
+    "prezzo": 225.0
   },
   {
     "codiceAdm": "22106",
@@ -12562,10 +12562,10 @@
   {
     "codiceAdm": "21294",
     "categoria": "Sigari",
-    "marca": "HENRY CLAY WAR HAWK TORO da 25 pezzi 1.",
+    "marca": "HENRY CLAY WAR HAWK TORO da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 242.5
+    "prezzo": 250.0
   },
   {
     "codiceAdm": "20750",
@@ -12597,23 +12597,31 @@
     "marca": "HOYO DE MONTERREY CORONATIONS da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 275.0
+    "prezzo": 285.0
+  },
+  {
+    "codiceAdm": "21282",
+    "categoria": "Sigari",
+    "marca": "HOYO DE MONTERREY DESTINOS da 20 pezzi 10. 1.",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 40.0
   },
   {
     "codiceAdm": "19342",
     "categoria": "Sigari",
-    "marca": "HOYO DE MONTERREY DOUBLE CORONAS da 50 pezzi 6. 1.",
+    "marca": "HOYO DE MONTERREY DOUBLE CORONAS da 50 pezzi 7. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 700.0
+    "prezzo": 800.0
   },
   {
     "codiceAdm": "21281",
     "categoria": "Sigari",
-    "marca": "HOYO DE MONTERREY DOUBLE CORONAS da 25 pezzi 6.",
+    "marca": "HOYO DE MONTERREY DOUBLE CORONAS da 25 pezzi 7.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 850.0
+    "prezzo": 900.0
   },
   {
     "codiceAdm": "19813",
@@ -12626,18 +12634,18 @@
   {
     "codiceAdm": "19168",
     "categoria": "Sigari",
-    "marca": "HOYO DE MONTERREY ELEGANTES da 10 pezzi 3.",
+    "marca": "HOYO DE MONTERREY ELEGANTES da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 185.0
+    "prezzo": 200.0
   },
   {
     "codiceAdm": "18656",
     "categoria": "Sigari",
-    "marca": "HOYO DE MONTERREY EPICURE DE LUXE da 10 pezzi 3.",
+    "marca": "HOYO DE MONTERREY EPICURE DE LUXE da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 195.0
+    "prezzo": 200.0
   },
   {
     "codiceAdm": "20565",
@@ -12645,7 +12653,7 @@
     "marca": "HOYO DE MONTERREY EPICURE ESPECIAL da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 562.5
+    "prezzo": 587.5
   },
   {
     "codiceAdm": "21144",
@@ -12653,7 +12661,7 @@
     "marca": "HOYO DE MONTERREY EPICURE ESPECIAL CELLO da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 124.0
+    "prezzo": 129.0
   },
   {
     "codiceAdm": "18172",
@@ -12661,7 +12669,7 @@
     "marca": "HOYO DE MONTERREY EPICURE ESPECIAL HABANA da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 225.0
+    "prezzo": 235.0
   },
   {
     "codiceAdm": "20485",
@@ -12669,7 +12677,7 @@
     "marca": "HOYO DE MONTERREY EPICURE ESPECIAL TUBOS da 3 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 78.0
+    "prezzo": 81.0
   },
   {
     "codiceAdm": "16384",
@@ -12677,7 +12685,7 @@
     "marca": "HOYO DE MONTERREY EPICURE N. 1 da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 500.0
+    "prezzo": 525.0
   },
   {
     "codiceAdm": "15472",
@@ -12685,7 +12693,15 @@
     "marca": "HOYO DE MONTERREY EPICURE N. 2 da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 500.0
+    "prezzo": 525.0
+  },
+  {
+    "codiceAdm": "17648",
+    "categoria": "Sigari",
+    "marca": "HOYO DE MONTERREY EPICURE N. 2 da 50 pezzi 4. 1.",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 50.0
   },
   {
     "codiceAdm": "18375",
@@ -12693,7 +12709,7 @@
     "marca": "HOYO DE MONTERREY EPICURE N. 2 TUBOS da 1 pezzo 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 22.5
+    "prezzo": 23.5
   },
   {
     "codiceAdm": "20486",
@@ -12701,7 +12717,7 @@
     "marca": "HOYO DE MONTERREY EPICURE N. 2 TUBOS da 3 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 67.5
+    "prezzo": 70.5
   },
   {
     "codiceAdm": "20966",
@@ -12709,7 +12725,7 @@
     "marca": "HOYO DE MONTERREY EPICURE N. 3 da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 212.0
+    "prezzo": 220.0
   },
   {
     "codiceAdm": "20967",
@@ -12717,7 +12733,7 @@
     "marca": "HOYO DE MONTERREY EPICURE N. 3 da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 530.0
+    "prezzo": 550.0
   },
   {
     "codiceAdm": "21765",
@@ -12725,7 +12741,7 @@
     "marca": "HOYO DE MONTERREY EPICURE N° 2 CELLO da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 270.0
+    "prezzo": 282.5
   },
   {
     "codiceAdm": "21839",
@@ -12733,7 +12749,7 @@
     "marca": "HOYO DE MONTERREY EPICURE NO. 2 da 3 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 60.0
+    "prezzo": 63.0
   },
   {
     "codiceAdm": "19646",
@@ -12741,23 +12757,23 @@
     "marca": "HOYO DE MONTERREY ESCOGIDOS da 10 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 280.0
+    "prezzo": 290.0
   },
   {
     "codiceAdm": "19618",
     "categoria": "Sigari",
-    "marca": "HOYO DE MONTERREY HOYO DE RIO SECO da 10 pezzi 5.",
+    "marca": "HOYO DE MONTERREY HOYO DE RIO SECO da 10 pezzi 6.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 290.0
+    "prezzo": 300.0
   },
   {
     "codiceAdm": "19645",
     "categoria": "Sigari",
-    "marca": "HOYO DE MONTERREY HOYO DE RIO SECO da 25 pezzi 5.",
+    "marca": "HOYO DE MONTERREY HOYO DE RIO SECO da 25 pezzi 6.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 725.0
+    "prezzo": 750.0
   },
   {
     "codiceAdm": "19959",
@@ -12765,7 +12781,7 @@
     "marca": "HOYO DE MONTERREY LE HOYO DE RIO SECO da 1 pezzo 6.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 32.0
+    "prezzo": 33.0
   },
   {
     "codiceAdm": "20487",
@@ -12773,7 +12789,7 @@
     "marca": "HOYO DE MONTERREY LE HOYO DE RIO SECO da 3 pezzi 6.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 96.0
+    "prezzo": 99.0
   },
   {
     "codiceAdm": "20488",
@@ -12781,7 +12797,7 @@
     "marca": "HOYO DE MONTERREY LE HOYO DE SAN JUAN da 3 pezzi 6.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 90.0
+    "prezzo": 93.0
   },
   {
     "codiceAdm": "21838",
@@ -12789,7 +12805,7 @@
     "marca": "HOYO DE MONTERREY LE HOYO DE SAN LUIS da 10 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 250.0
+    "prezzo": 258.0
   },
   {
     "codiceAdm": "22092",
@@ -12797,7 +12813,7 @@
     "marca": "HOYO DE MONTERREY LE HOYO DE SAN LUIS da 25 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 625.0
+    "prezzo": 645.0
   },
   {
     "codiceAdm": "20960",
@@ -12813,7 +12829,7 @@
     "marca": "HOYO DE MONTERREY PALMAS EXTRA da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 212.5
+    "prezzo": 220.0
   },
   {
     "codiceAdm": "17650",
@@ -12821,7 +12837,7 @@
     "marca": "HOYO DE MONTERREY PETIT ROBUSTO da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 387.5
+    "prezzo": 400.0
   },
   {
     "codiceAdm": "19962",
@@ -12845,7 +12861,7 @@
     "marca": "HOYO DE MONTERREY RIO SECO CELLO da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 350.0
+    "prezzo": 370.0
   },
   {
     "codiceAdm": "18899",
@@ -12853,7 +12869,7 @@
     "marca": "HOYO DE MONTERREY SERIE LE HOYO DE SAN JUAN da 25 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 650.0
+    "prezzo": 675.0
   },
   {
     "codiceAdm": "18923",
@@ -12861,7 +12877,7 @@
     "marca": "HOYO DE MONTERREY SERIE LE HOYO DE SAN JUAN da 10 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 260.0
+    "prezzo": 270.0
   },
   {
     "codiceAdm": "20731",
@@ -12869,7 +12885,7 @@
     "marca": "HOYO DE MONTERREY SOUVENIR DE LUXE da 5 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 75.0
+    "prezzo": 80.0
   },
   {
     "codiceAdm": "17777",
@@ -13173,7 +13189,7 @@
     "marca": "J. CORTES CORONA DOMINICAN da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 36.0
+    "prezzo": 36.2
   },
   {
     "codiceAdm": "3954",
@@ -13181,7 +13197,7 @@
     "marca": "J. CORTES CORONA DOMINICAN 2 da 2 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 7.4
+    "prezzo": 7.6
   },
   {
     "codiceAdm": "3878",
@@ -13189,7 +13205,7 @@
     "marca": "J. CORTES CORONA HONDURAS da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 36.0
+    "prezzo": 36.2
   },
   {
     "codiceAdm": "3955",
@@ -13197,7 +13213,7 @@
     "marca": "J. CORTES CORONA HONDURAS 2 da 2 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 7.4
+    "prezzo": 7.6
   },
   {
     "codiceAdm": "578",
@@ -13205,7 +13221,7 @@
     "marca": "J. CORTES CORONA SUMATRA da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 37.0
+    "prezzo": 37.2
   },
   {
     "codiceAdm": "3925",
@@ -13213,7 +13229,7 @@
     "marca": "J. CORTES CORONA SUMATRA 2 da 2 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 7.4
+    "prezzo": 7.6
   },
   {
     "codiceAdm": "18032",
@@ -13221,7 +13237,7 @@
     "marca": "J.L.PIEDRA PETIT CAZADORES da 5 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 12.5
+    "prezzo": 13.0
   },
   {
     "codiceAdm": "18846",
@@ -13261,7 +13277,7 @@
     "marca": "JOSE' L. PIEDRA BREVAS da 5 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 15.0
+    "prezzo": 16.0
   },
   {
     "codiceAdm": "19997",
@@ -13269,7 +13285,7 @@
     "marca": "JOSE' L. PIEDRA BREVAS da 12 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 36.0
+    "prezzo": 38.4
   },
   {
     "codiceAdm": "16568",
@@ -13277,7 +13293,7 @@
     "marca": "JOSE' L. PIEDRA CAZADORES da 5 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 17.5
+    "prezzo": 18.0
   },
   {
     "codiceAdm": "20157",
@@ -13285,7 +13301,7 @@
     "marca": "JOSE' L. PIEDRA CAZADORES da 12 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 42.0
+    "prezzo": 43.2
   },
   {
     "codiceAdm": "16579",
@@ -13293,7 +13309,7 @@
     "marca": "JOSE' L. PIEDRA CONSERVAS da 5 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 17.5
+    "prezzo": 18.0
   },
   {
     "codiceAdm": "20121",
@@ -13301,7 +13317,7 @@
     "marca": "JOSE' L. PIEDRA CONSERVAS da 12 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 42.0
+    "prezzo": 43.2
   },
   {
     "codiceAdm": "21146",
@@ -13317,7 +13333,7 @@
     "marca": "JOSE' L. PIEDRA PETIT CABALLEROS da 12 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 42.0
+    "prezzo": 43.2
   },
   {
     "codiceAdm": "19958",
@@ -13325,7 +13341,7 @@
     "marca": "JOSE' L. PIEDRA PETIT CABALLEROS da 3 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 10.5
+    "prezzo": 10.8
   },
   {
     "codiceAdm": "20072",
@@ -13333,7 +13349,7 @@
     "marca": "JOSE' L. PIEDRA PETIT CAZADORES da 12 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 30.0
+    "prezzo": 31.2
   },
   {
     "codiceAdm": "20006",
@@ -13685,7 +13701,7 @@
     "marca": "JUAN LOPEZ SELECCION ESPECIAL da 25 pezzi 8. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 65.0
+    "prezzo": 100.0
   },
   {
     "codiceAdm": "15497",
@@ -13693,7 +13709,7 @@
     "marca": "JUAN LOPEZ SELECCION N. 1 da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 387.5
+    "prezzo": 400.0
   },
   {
     "codiceAdm": "15903",
@@ -13701,7 +13717,7 @@
     "marca": "JUAN LOPEZ SELECCION N.2 da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 387.5
+    "prezzo": 400.0
   },
   {
     "codiceAdm": "20098",
@@ -14442,10 +14458,10 @@
   {
     "codiceAdm": "18936",
     "categoria": "Sigari",
-    "marca": "LA ESCEPCION DON JOSE' EDIZIONE LIMITATA 2015 da 25 pezzi 5.",
+    "marca": "LA ESCEPCION DON JOSE' EDIZIONE LIMITATA 2015 da 25 pezzi 14. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 650.0
+    "prezzo": 750.0
   },
   {
     "codiceAdm": "21917",
@@ -14454,14 +14470,6 @@
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
     "prezzo": 675.0
-  },
-  {
-    "codiceAdm": "21916",
-    "categoria": "Sigari",
-    "marca": "LA ESCEPCION SELECTOS REALES da 50 pezzi 10. 2.",
-    "modello": "",
-    "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 500.0
   },
   {
     "codiceAdm": "21498",
@@ -14557,7 +14565,7 @@
     "marca": "LA FLOR DE CANO ELEGIDOS da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 65.0
+    "prezzo": 67.0
   },
   {
     "codiceAdm": "20568",
@@ -14565,7 +14573,7 @@
     "marca": "LA FLOR DE CANO ELEGIDOS da 3 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 19.5
+    "prezzo": 20.1
   },
   {
     "codiceAdm": "19299",
@@ -14957,7 +14965,7 @@
     "marca": "LA GLORIA CUBANA GLORIAS da 20 pezzi 8.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 840.0
+    "prezzo": 880.0
   },
   {
     "codiceAdm": "19123",
@@ -14965,7 +14973,7 @@
     "marca": "LA GLORIA CUBANA MEDAILLE D'OR N. 4 da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 257.5
+    "prezzo": 275.0
   },
   {
     "codiceAdm": "20965",
@@ -14973,7 +14981,7 @@
     "marca": "LA GLORIA CUBANA TURQUINOS da 10 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 180.0
+    "prezzo": 185.0
   },
   {
     "codiceAdm": "18803",
@@ -16765,7 +16773,7 @@
     "marca": "MONTECRISTO DOUBLE EDMUNDO da 25 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 717.5
+    "prezzo": 740.0
   },
   {
     "codiceAdm": "18752",
@@ -16773,7 +16781,7 @@
     "marca": "MONTECRISTO DOUBLE EDMUNDO da 10 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 287.0
+    "prezzo": 296.0
   },
   {
     "codiceAdm": "19349",
@@ -16781,7 +16789,7 @@
     "marca": "MONTECRISTO DUMAS da 20 pezzi 11. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 120.0
+    "prezzo": 160.0
   },
   {
     "codiceAdm": "17572",
@@ -16789,7 +16797,7 @@
     "marca": "MONTECRISTO EDMUNDO da 25 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 662.5
+    "prezzo": 682.5
   },
   {
     "codiceAdm": "21682",
@@ -16797,15 +16805,15 @@
     "marca": "MONTECRISTO EDMUNDO da 3 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 79.5
+    "prezzo": 81.9
   },
   {
     "codiceAdm": "21147",
     "categoria": "Sigari",
-    "marca": "MONTECRISTO EDMUNDO CELLO da 25 pezzi 2.",
+    "marca": "MONTECRISTO EDMUNDO CELLO da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 370.0
+    "prezzo": 385.0
   },
   {
     "codiceAdm": "21112",
@@ -16821,7 +16829,7 @@
     "marca": "MONTECRISTO EDMUNDO TUBOS da 1 pezzo 6.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 30.6
+    "prezzo": 31.5
   },
   {
     "codiceAdm": "20500",
@@ -16829,7 +16837,7 @@
     "marca": "MONTECRISTO EDMUNDO TUBOS da 3 pezzi 6.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 91.8
+    "prezzo": 94.5
   },
   {
     "codiceAdm": "22093",
@@ -16845,7 +16853,7 @@
     "marca": "MONTECRISTO EN CELLO 5 da 1 pezzo 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 7.1
+    "prezzo": 7.3
   },
   {
     "codiceAdm": "21148",
@@ -16853,15 +16861,15 @@
     "marca": "MONTECRISTO EN CELLO 5 da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 71.0
+    "prezzo": 73.0
   },
   {
     "codiceAdm": "15498",
     "categoria": "Sigari",
-    "marca": "MONTECRISTO ESPECIALES N. 2 da 25 pezzi 4.",
+    "marca": "MONTECRISTO ESPECIALES N. 2 da 25 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 612.5
+    "prezzo": 635.0
   },
   {
     "codiceAdm": "21819",
@@ -16869,7 +16877,7 @@
     "marca": "MONTECRISTO HEREDEROS da 20 pezzi 12. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 240.0
+    "prezzo": 280.0
   },
   {
     "codiceAdm": "19351",
@@ -16877,7 +16885,7 @@
     "marca": "MONTECRISTO LEYENDA da 20 pezzi 16. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 600.0
+    "prezzo": 660.0
   },
   {
     "codiceAdm": "18247",
@@ -16885,7 +16893,7 @@
     "marca": "MONTECRISTO LINEA OPEN EAGLE da 20 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 570.0
+    "prezzo": 588.0
   },
   {
     "codiceAdm": "18248",
@@ -16893,15 +16901,15 @@
     "marca": "MONTECRISTO LINEA OPEN JUNIOR da 20 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 250.0
+    "prezzo": 258.0
   },
   {
     "codiceAdm": "18289",
     "categoria": "Sigari",
-    "marca": "MONTECRISTO LINEA OPEN JUNIOR TUBOS da 1 pezzo 2.",
+    "marca": "MONTECRISTO LINEA OPEN JUNIOR TUBOS da 1 pezzo 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 13.9
+    "prezzo": 17.0
   },
   {
     "codiceAdm": "18278",
@@ -16909,7 +16917,7 @@
     "marca": "MONTECRISTO LINEA OPEN MASTER da 20 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 420.0
+    "prezzo": 432.0
   },
   {
     "codiceAdm": "18250",
@@ -16917,15 +16925,15 @@
     "marca": "MONTECRISTO LINEA OPEN REGATA da 20 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 344.0
+    "prezzo": 354.0
   },
   {
     "codiceAdm": "19350",
     "categoria": "Sigari",
-    "marca": "MONTECRISTO MALTES da 20 pezzi 14. 1.",
+    "marca": "MONTECRISTO MALTES da 20 pezzi 16. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 400.0
+    "prezzo": 600.0
   },
   {
     "codiceAdm": "18996",
@@ -16933,7 +16941,7 @@
     "marca": "MONTECRISTO MEDIA CORONA da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 287.5
+    "prezzo": 295.0
   },
   {
     "codiceAdm": "19438",
@@ -16941,7 +16949,7 @@
     "marca": "MONTECRISTO MEDIA CORONA 5 da 5 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 70.0
+    "prezzo": 72.0
   },
   {
     "codiceAdm": "19908",
@@ -16949,7 +16957,7 @@
     "marca": "MONTECRISTO N. 1 da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 590.0
+    "prezzo": 607.5
   },
   {
     "codiceAdm": "16374",
@@ -16957,7 +16965,7 @@
     "marca": "MONTECRISTO N. 2 da 25 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 662.5
+    "prezzo": 687.5
   },
   {
     "codiceAdm": "17828",
@@ -16965,7 +16973,7 @@
     "marca": "MONTECRISTO N. 2 da 10 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 265.0
+    "prezzo": 275.0
   },
   {
     "codiceAdm": "316",
@@ -16973,7 +16981,7 @@
     "marca": "MONTECRISTO N. 4 da 5 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 75.0
+    "prezzo": 77.5
   },
   {
     "codiceAdm": "15488",
@@ -16981,7 +16989,7 @@
     "marca": "MONTECRISTO N. 4 da 3 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 45.0
+    "prezzo": 46.5
   },
   {
     "codiceAdm": "17631",
@@ -16989,7 +16997,7 @@
     "marca": "MONTECRISTO N. 4 da 10 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 150.0
+    "prezzo": 155.0
   },
   {
     "codiceAdm": "20765",
@@ -16997,7 +17005,7 @@
     "marca": "MONTECRISTO N. 4 da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 375.0
+    "prezzo": 387.5
   },
   {
     "codiceAdm": "17426",
@@ -17005,7 +17013,7 @@
     "marca": "MONTECRISTO N. 5 da 5 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 62.5
+    "prezzo": 65.0
   },
   {
     "codiceAdm": "17533",
@@ -17013,7 +17021,7 @@
     "marca": "MONTECRISTO N. 5 da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 125.0
+    "prezzo": 130.0
   },
   {
     "codiceAdm": "20236",
@@ -17021,7 +17029,7 @@
     "marca": "MONTECRISTO N. 5 da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 312.5
+    "prezzo": 325.0
   },
   {
     "codiceAdm": "19359",
@@ -17029,7 +17037,7 @@
     "marca": "MONTECRISTO No. 2 CELLO da 1 pezzo 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 15.2
+    "prezzo": 15.8
   },
   {
     "codiceAdm": "21149",
@@ -17037,7 +17045,7 @@
     "marca": "MONTECRISTO NO. 2 CELLO da 10 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 152.0
+    "prezzo": 158.0
   },
   {
     "codiceAdm": "20854",
@@ -17045,7 +17053,7 @@
     "marca": "MONTECRISTO NO. 4 CELLO da 1 pezzo 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 8.7
+    "prezzo": 9.1
   },
   {
     "codiceAdm": "21150",
@@ -17053,7 +17061,7 @@
     "marca": "MONTECRISTO NO. 4 CELLO da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 87.0
+    "prezzo": 91.0
   },
   {
     "codiceAdm": "20501",
@@ -17061,7 +17069,7 @@
     "marca": "MONTECRISTO OPEN EAGLE TUBOS da 3 pezzi 6.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 97.5
+    "prezzo": 100.5
   },
   {
     "codiceAdm": "20502",
@@ -17069,7 +17077,7 @@
     "marca": "MONTECRISTO OPEN JUNIOR TUBOS da 3 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 49.5
+    "prezzo": 51.0
   },
   {
     "codiceAdm": "20503",
@@ -17077,7 +17085,7 @@
     "marca": "MONTECRISTO OPEN MASTER TUBOS da 3 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 75.0
+    "prezzo": 78.0
   },
   {
     "codiceAdm": "20504",
@@ -17085,7 +17093,7 @@
     "marca": "MONTECRISTO OPEN REGATA TUBOS da 3 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 65.1
+    "prezzo": 67.2
   },
   {
     "codiceAdm": "21626",
@@ -17093,7 +17101,7 @@
     "marca": "MONTECRISTO OPEN SLAM da 20 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 530.0
+    "prezzo": 546.0
   },
   {
     "codiceAdm": "19572",
@@ -17101,7 +17109,7 @@
     "marca": "MONTECRISTO PETIT CELLO da 1 pezzo 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 12.1
+    "prezzo": 12.6
   },
   {
     "codiceAdm": "21151",
@@ -17109,7 +17117,7 @@
     "marca": "MONTECRISTO PETIT CELLO da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 121.0
+    "prezzo": 126.0
   },
   {
     "codiceAdm": "21152",
@@ -17117,7 +17125,7 @@
     "marca": "MONTECRISTO PETIT CELLO N.2 da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 115.0
+    "prezzo": 122.0
   },
   {
     "codiceAdm": "20237",
@@ -17125,7 +17133,7 @@
     "marca": "MONTECRISTO PETIT DUE CELLO da 1 pezzo 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 10.95
+    "prezzo": 12.2
   },
   {
     "codiceAdm": "21153",
@@ -17133,7 +17141,7 @@
     "marca": "MONTECRISTO PETIT DUE CELLO da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 292.5
+    "prezzo": 305.0
   },
   {
     "codiceAdm": "17968",
@@ -17141,7 +17149,7 @@
     "marca": "MONTECRISTO PETIT EDMUNDO da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 530.0
+    "prezzo": 545.0
   },
   {
     "codiceAdm": "17969",
@@ -17149,7 +17157,7 @@
     "marca": "MONTECRISTO PETIT EDMUNDO da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 212.0
+    "prezzo": 218.0
   },
   {
     "codiceAdm": "18119",
@@ -17157,7 +17165,7 @@
     "marca": "MONTECRISTO PETIT EDMUNDO TUBOS da 1 pezzo 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 25.4
+    "prezzo": 26.5
   },
   {
     "codiceAdm": "20505",
@@ -17165,15 +17173,15 @@
     "marca": "MONTECRISTO PETIT EDMUNDO TUBOS da 3 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 76.2
+    "prezzo": 79.5
   },
   {
     "codiceAdm": "20506",
     "categoria": "Sigari",
-    "marca": "MONTECRISTO PETIT N. 2 TUBOS da 3 pezzi 4.",
+    "marca": "MONTECRISTO PETIT N. 2 TUBOS da 3 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 72.9
+    "prezzo": 76.5
   },
   {
     "codiceAdm": "18778",
@@ -17181,7 +17189,7 @@
     "marca": "MONTECRISTO PETIT N.2 da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 505.0
+    "prezzo": 520.0
   },
   {
     "codiceAdm": "18779",
@@ -17189,15 +17197,15 @@
     "marca": "MONTECRISTO PETIT N.2 da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 202.0
+    "prezzo": 208.0
   },
   {
     "codiceAdm": "19077",
     "categoria": "Sigari",
-    "marca": "MONTECRISTO PETIT N.2 TUBOS da 1 pezzo 4.",
+    "marca": "MONTECRISTO PETIT N.2 TUBOS da 1 pezzo 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 24.3
+    "prezzo": 25.5
   },
   {
     "codiceAdm": "17105",
@@ -17205,7 +17213,7 @@
     "marca": "MONTECRISTO PETIT TUBOS da 1 pezzo 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 16.0
+    "prezzo": 19.6
   },
   {
     "codiceAdm": "21046",
@@ -17213,7 +17221,7 @@
     "marca": "MONTECRISTO PETIT TUBOS da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 475.0
+    "prezzo": 490.0
   },
   {
     "codiceAdm": "20680",
@@ -17221,7 +17229,7 @@
     "marca": "MONTECRISTO WIDE EDMUNDO da 25 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 650.0
+    "prezzo": 675.0
   },
   {
     "codiceAdm": "20681",
@@ -17229,23 +17237,23 @@
     "marca": "MONTECRISTO WIDE EDMUNDO da 10 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 260.0
+    "prezzo": 270.0
   },
   {
     "codiceAdm": "20856",
     "categoria": "Sigari",
-    "marca": "MONTECRISTO WIDE EDMUNDO CELLO da 1 pezzo 2.",
+    "marca": "MONTECRISTO WIDE EDMUNDO CELLO da 1 pezzo 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 14.8
+    "prezzo": 15.4
   },
   {
     "codiceAdm": "21154",
     "categoria": "Sigari",
-    "marca": "MONTECRISTO WIDE EDMUNDO CELLO da 10 pezzi 2.",
+    "marca": "MONTECRISTO WIDE EDMUNDO CELLO da 10 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 148.0
+    "prezzo": 154.0
   },
   {
     "codiceAdm": "19347",
@@ -17733,7 +17741,7 @@
     "marca": "NEOS COUNTRY CORONA DUO da 2 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 4.0
+    "prezzo": 4.1
   },
   {
     "codiceAdm": "17925",
@@ -18005,7 +18013,7 @@
     "marca": "NUB CAMEROON 358 da 24 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 216.0
+    "prezzo": 220.8
   },
   {
     "codiceAdm": "18398",
@@ -18013,7 +18021,7 @@
     "marca": "NUB CAMEROON 460 da 24 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 240.0
+    "prezzo": 244.8
   },
   {
     "codiceAdm": "18312",
@@ -18021,7 +18029,7 @@
     "marca": "NUB CONNECTICUT 358 da 24 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 216.0
+    "prezzo": 220.8
   },
   {
     "codiceAdm": "3960",
@@ -18029,7 +18037,7 @@
     "marca": "NUB CONNECTICUT 460 da 24 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 240.0
+    "prezzo": 244.8
   },
   {
     "codiceAdm": "3958",
@@ -18037,7 +18045,7 @@
     "marca": "NUB MADURO 460 da 24 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 264.0
+    "prezzo": 268.8
   },
   {
     "codiceAdm": "18313",
@@ -18045,7 +18053,7 @@
     "marca": "NUB SUN GROWN 358 da 24 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 240.0
+    "prezzo": 244.8
   },
   {
     "codiceAdm": "18400",
@@ -18053,7 +18061,7 @@
     "marca": "NUB SUN GROWN 460 da 24 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 264.0
+    "prezzo": 268.8
   },
   {
     "codiceAdm": "20052",
@@ -18061,7 +18069,7 @@
     "marca": "NUB VARIETY SAMPLER da 4 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 50.0
+    "prezzo": 51.0
   },
   {
     "codiceAdm": "20580",
@@ -18085,7 +18093,7 @@
     "marca": "OLIVA CONNECTICUT RESERVE DOUBLE TORO da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 107.0
+    "prezzo": 109.0
   },
   {
     "codiceAdm": "20918",
@@ -18101,7 +18109,7 @@
     "marca": "OLIVA CONNECTICUT RESERVE ROBUSTO da 20 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 184.0
+    "prezzo": 188.0
   },
   {
     "codiceAdm": "21550",
@@ -18125,7 +18133,7 @@
     "marca": "OLIVA ROBUSTO SAMPLER da 5 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 60.0
+    "prezzo": 62.5
   },
   {
     "codiceAdm": "20067",
@@ -18165,7 +18173,7 @@
     "marca": "OLIVA SERIE G CAMEROON da 5 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 23.5
+    "prezzo": 24.5
   },
   {
     "codiceAdm": "21776",
@@ -18197,7 +18205,7 @@
     "marca": "OLIVA SERIE O HABANO da 5 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 23.5
+    "prezzo": 24.5
   },
   {
     "codiceAdm": "21777",
@@ -18237,7 +18245,7 @@
     "marca": "OLIVA SERIE V BELICOSO da 24 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 300.0
+    "prezzo": 307.2
   },
   {
     "codiceAdm": "21665",
@@ -18253,7 +18261,7 @@
     "marca": "OLIVA SERIE V DOUBLE ROBUSTO da 24 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 300.0
+    "prezzo": 307.2
   },
   {
     "codiceAdm": "20169",
@@ -18269,7 +18277,7 @@
     "marca": "OLIVA SERIE V DOUBLE TORO da 24 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 360.0
+    "prezzo": 367.2
   },
   {
     "codiceAdm": "20168",
@@ -18285,7 +18293,7 @@
     "marca": "OLIVA SERIE V LANCERO da 24 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 300.0
+    "prezzo": 307.2
   },
   {
     "codiceAdm": "20272",
@@ -18293,7 +18301,7 @@
     "marca": "OLIVA SERIE V MADURO DOUBLE ROBUSTO da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 130.0
+    "prezzo": 133.0
   },
   {
     "codiceAdm": "20273",
@@ -18301,7 +18309,7 @@
     "marca": "OLIVA SERIE V MADURO DOUBLE TORO da 10 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 155.0
+    "prezzo": 158.0
   },
   {
     "codiceAdm": "21858",
@@ -18365,7 +18373,7 @@
     "marca": "OLIVA SERIE V MELANIO FIGURADO da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 235.0
+    "prezzo": 240.0
   },
   {
     "codiceAdm": "21666",
@@ -18381,7 +18389,7 @@
     "marca": "OLIVA SERIE V MELANIO MADURO ROBUSTO da 10 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 180.0
+    "prezzo": 185.0
   },
   {
     "codiceAdm": "20921",
@@ -18389,7 +18397,7 @@
     "marca": "OLIVA SERIE V MELANIO MADURO TORPEDO da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 235.0
+    "prezzo": 240.0
   },
   {
     "codiceAdm": "19038",
@@ -18397,7 +18405,7 @@
     "marca": "OLIVA SERIE V MELANIO N.4 da 10 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 150.0
+    "prezzo": 155.0
   },
   {
     "codiceAdm": "19039",
@@ -18405,7 +18413,7 @@
     "marca": "OLIVA SERIE V MELANIO ROBUSTO da 10 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 180.0
+    "prezzo": 185.0
   },
   {
     "codiceAdm": "20170",
@@ -18437,7 +18445,7 @@
     "marca": "OLIVA SERIE V SPECIAL V FIGURADO da 24 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 444.0
+    "prezzo": 451.2
   },
   {
     "codiceAdm": "18322",
@@ -18445,7 +18453,7 @@
     "marca": "OLIVA SERIE V TORPEDO da 24 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 360.0
+    "prezzo": 367.2
   },
   {
     "codiceAdm": "22101",
@@ -18869,31 +18877,31 @@
     "marca": "PARTAGAS 20 MAESTRO da 20 pezzi 16. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 600.0
+    "prezzo": 660.0
   },
   {
     "codiceAdm": "21102",
     "categoria": "Sigari",
-    "marca": "PARTAGAS 20 ORIGEN da 20 pezzi 15. 1.",
+    "marca": "PARTAGAS 20 ORIGEN da 20 pezzi 16. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 560.0
+    "prezzo": 620.0
   },
   {
     "codiceAdm": "21104",
     "categoria": "Sigari",
-    "marca": "PARTAGAS 20 RITO da 20 pezzi 16. 1.",
+    "marca": "PARTAGAS 20 RITO da 20 pezzi 17. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 660.0
+    "prezzo": 720.0
   },
   {
     "codiceAdm": "15479",
     "categoria": "Sigari",
-    "marca": "PARTAGAS 8-9-8 da 25 pezzi 4.",
+    "marca": "PARTAGAS 8-9-8 da 25 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 615.0
+    "prezzo": 650.0
   },
   {
     "codiceAdm": "20567",
@@ -18901,15 +18909,15 @@
     "marca": "PARTAGAS ALIADOS da 20 pezzi 10. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 30.0
+    "prezzo": 60.0
   },
   {
-    "codiceAdm": "600",
+    "codiceAdm": "640",
     "categoria": "Sigari",
     "marca": "20 PARTAGAS ARISTOCRATS da 25 pezzi 1.,00",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 200.0
+    "prezzo": 205.0
   },
   {
     "codiceAdm": "19721",
@@ -18917,7 +18925,7 @@
     "marca": "PARTAGAS CAPITOLS da 5 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 80.0
+    "prezzo": 82.5
   },
   {
     "codiceAdm": "21069",
@@ -18925,7 +18933,7 @@
     "marca": "PARTAGAS CORONAS JUNIOR TUBOS da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 262.5
+    "prezzo": 270.0
   },
   {
     "codiceAdm": "21047",
@@ -18933,7 +18941,7 @@
     "marca": "PARTAGAS CORONAS SENIOR da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 275.0
+    "prezzo": 282.5
   },
   {
     "codiceAdm": "18028",
@@ -18941,7 +18949,7 @@
     "marca": "PARTAGAS CULEBRAS da 9 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 138.6
+    "prezzo": 144.0
   },
   {
     "codiceAdm": "21155",
@@ -18949,7 +18957,7 @@
     "marca": "PARTAGAS D N.4 CELLO da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 117.0
+    "prezzo": 123.0
   },
   {
     "codiceAdm": "19626",
@@ -18957,7 +18965,7 @@
     "marca": "PARTAGAS HABANEROS da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 200.0
+    "prezzo": 205.0
   },
   {
     "codiceAdm": "20079",
@@ -18970,10 +18978,10 @@
   {
     "codiceAdm": "21111",
     "categoria": "Sigari",
-    "marca": "PARTAGAS LINEA MAESTRA da 3 pezzi 24.",
+    "marca": "PARTAGAS LINEA MAESTRA da 3 pezzi 25.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 366.0
+    "prezzo": 378.0
   },
   {
     "codiceAdm": "18158",
@@ -18981,7 +18989,7 @@
     "marca": "PARTAGAS LUSITANIAS da 10 pezzi 7.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 360.0
+    "prezzo": 380.0
   },
   {
     "codiceAdm": "19772",
@@ -18989,7 +18997,7 @@
     "marca": "PARTAGAS LUSITANIAS da 50 pezzi 7. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 800.0
+    "prezzo": 900.0
   },
   {
     "codiceAdm": "21279",
@@ -18997,15 +19005,15 @@
     "marca": "PARTAGAS LUSITANIAS da 25 pezzi 7.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 900.0
+    "prezzo": 950.0
   },
   {
     "codiceAdm": "19008",
     "categoria": "Sigari",
-    "marca": "PARTAGAS MADURO N.1 da 25 pezzi 4.",
+    "marca": "PARTAGAS MADURO N.1 da 25 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 612.5
+    "prezzo": 637.5
   },
   {
     "codiceAdm": "19649",
@@ -19013,7 +19021,7 @@
     "marca": "PARTAGAS MADURO N.2 da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 590.0
+    "prezzo": 612.5
   },
   {
     "codiceAdm": "19648",
@@ -19021,7 +19029,7 @@
     "marca": "PARTAGAS MADURO N.3 da 25 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 667.5
+    "prezzo": 687.5
   },
   {
     "codiceAdm": "17853",
@@ -19029,7 +19037,7 @@
     "marca": "PARTAGAS MILLE FLEURS da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 90.0
+    "prezzo": 95.0
   },
   {
     "codiceAdm": "20123",
@@ -19037,7 +19045,7 @@
     "marca": "PARTAGAS MILLE FLEURS da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 225.0
+    "prezzo": 237.5
   },
   {
     "codiceAdm": "18187",
@@ -19045,7 +19053,7 @@
     "marca": "PARTAGAS SALOMONES da 10 pezzi 7.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 350.0
+    "prezzo": 370.0
   },
   {
     "codiceAdm": "15502",
@@ -19053,7 +19061,7 @@
     "marca": "PARTAGAS SERIE D N. 4 da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 525.0
+    "prezzo": 550.0
   },
   {
     "codiceAdm": "18159",
@@ -19061,7 +19069,7 @@
     "marca": "PARTAGAS SERIE D N. 4 da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 210.0
+    "prezzo": 220.0
   },
   {
     "codiceAdm": "18176",
@@ -19069,7 +19077,7 @@
     "marca": "PARTAGAS SERIE D N. 4 TUBOS da 1 pezzo 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 25.0
+    "prezzo": 26.0
   },
   {
     "codiceAdm": "20515",
@@ -19077,7 +19085,7 @@
     "marca": "PARTAGAS SERIE D N. 4 TUBOS da 3 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 75.0
+    "prezzo": 78.0
   },
   {
     "codiceAdm": "18432",
@@ -19085,7 +19093,7 @@
     "marca": "PARTAGAS SERIE D N. 5 da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 460.0
+    "prezzo": 475.0
   },
   {
     "codiceAdm": "18433",
@@ -19093,15 +19101,15 @@
     "marca": "PARTAGAS SERIE D N. 5 da 10 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 184.0
+    "prezzo": 190.0
   },
   {
     "codiceAdm": "20516",
     "categoria": "Sigari",
-    "marca": "PARTAGAS SERIE D N. 5 da 3 pezzi 4.",
+    "marca": "PARTAGAS SERIE D N. 5 da 3 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 69.0
+    "prezzo": 78.0
   },
   {
     "codiceAdm": "18938",
@@ -19109,7 +19117,7 @@
     "marca": "PARTAGAS SERIE D N. 6 da 20 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 300.0
+    "prezzo": 310.0
   },
   {
     "codiceAdm": "18968",
@@ -19117,7 +19125,7 @@
     "marca": "PARTAGAS SERIE D N. 6 da 5 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 75.0
+    "prezzo": 77.5
   },
   {
     "codiceAdm": "19548",
@@ -19141,7 +19149,7 @@
     "marca": "PARTAGAS SERIE D N.5 CELLO da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 105.0
+    "prezzo": 109.0
   },
   {
     "codiceAdm": "18434",
@@ -19149,7 +19157,7 @@
     "marca": "PARTAGAS SERIE E N. 2 da 25 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 625.0
+    "prezzo": 645.0
   },
   {
     "codiceAdm": "18435",
@@ -19157,15 +19165,15 @@
     "marca": "PARTAGAS SERIE E N. 2 da 5 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 125.0
+    "prezzo": 129.0
   },
   {
     "codiceAdm": "19185",
     "categoria": "Sigari",
-    "marca": "PARTAGAS SERIE E N. 2 TUBOS da 1 pezzo 4.",
+    "marca": "PARTAGAS SERIE E N. 2 TUBOS da 1 pezzo 6.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 23.0
+    "prezzo": 31.0
   },
   {
     "codiceAdm": "20517",
@@ -19181,15 +19189,15 @@
     "marca": "PARTAGAS SERIE E NO. 2 TUBOS da 3 pezzi 6.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 90.0
+    "prezzo": 93.0
   },
   {
     "codiceAdm": "20213",
     "categoria": "Sigari",
-    "marca": "PARTAGAS SERIE P N. 2 da 25 pezzi 4.",
+    "marca": "PARTAGAS SERIE P N. 2 da 25 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 612.5
+    "prezzo": 637.5
   },
   {
     "codiceAdm": "20238",
@@ -19205,15 +19213,15 @@
     "marca": "PARTAGAS SERIE P N. 2 CELLO da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 345.0
+    "prezzo": 362.5
   },
   {
     "codiceAdm": "17724",
     "categoria": "Sigari",
-    "marca": "PARTAGAS SERIE P NO 2 da 10 pezzi 4.",
+    "marca": "PARTAGAS SERIE P NO 2 da 10 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 245.0
+    "prezzo": 255.0
   },
   {
     "codiceAdm": "18115",
@@ -19221,7 +19229,7 @@
     "marca": "PARTAGAS SERIE P NO. 2 TUBOS da 1 pezzo 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 29.0
+    "prezzo": 29.9
   },
   {
     "codiceAdm": "20518",
@@ -19229,7 +19237,7 @@
     "marca": "PARTAGAS SERIE P. NO. 2 da 3 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 87.0
+    "prezzo": 89.7
   },
   {
     "codiceAdm": "19549",
@@ -19245,7 +19253,7 @@
     "marca": "PARTAGAS SHORT CELLO da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 160.0
+    "prezzo": 167.5
   },
   {
     "codiceAdm": "15507",
@@ -19253,7 +19261,7 @@
     "marca": "PARTAGAS SHORTS da 50 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 550.0
+    "prezzo": 575.0
   },
   {
     "codiceAdm": "18485",
@@ -19261,7 +19269,7 @@
     "marca": "PARTAGAS SHORTS da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 275.0
+    "prezzo": 287.5
   },
   {
     "codiceAdm": "21074",
@@ -19757,15 +19765,15 @@
     "marca": "PEREZ-CARRILLO ENCORE CELESTIAL 20 da 20 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 410.0
+    "prezzo": 420.0
   },
   {
     "codiceAdm": "20644",
     "categoria": "Sigari",
-    "marca": "PEREZ-CARRILLO ENCORE MAJESTIC 20 da 20 pezzi 3.",
+    "marca": "PEREZ-CARRILLO ENCORE MAJESTIC 20 da 20 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 390.0
+    "prezzo": 400.0
   },
   {
     "codiceAdm": "20646",
@@ -19773,23 +19781,23 @@
     "marca": "PEREZ-CARRILLO LA HISTORIA E-III 20 da 20 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 420.0
+    "prezzo": 430.0
   },
   {
     "codiceAdm": "20922",
     "categoria": "Sigari",
-    "marca": "PEREZ-CARRILLO LA HISTORIA EL SENADOR da 20 pezzi 3.",
+    "marca": "PEREZ-CARRILLO LA HISTORIA EL SENADOR da 20 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 390.0
+    "prezzo": 400.0
   },
   {
     "codiceAdm": "20642",
     "categoria": "Sigari",
-    "marca": "PEREZ-CARRILLO PLEDGE PREQUEL 20 da 20 pezzi 3.",
+    "marca": "PEREZ-CARRILLO PLEDGE PREQUEL 20 da 20 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 390.0
+    "prezzo": 400.0
   },
   {
     "codiceAdm": "20643",
@@ -19797,7 +19805,7 @@
     "marca": "PEREZ-CARRILLO PLEDGE SOJOURN 20 da 20 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 420.0
+    "prezzo": 430.0
   },
   {
     "codiceAdm": "20647",
@@ -19813,7 +19821,7 @@
     "marca": "PERLA DE CALVANO ROBUSTO da 5 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 15.5
+    "prezzo": 16.0
   },
   {
     "codiceAdm": "21423",
@@ -19821,7 +19829,7 @@
     "marca": "PERLA DE CALVANO ROBUSTO da 25 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 77.5
+    "prezzo": 80.0
   },
   {
     "codiceAdm": "20459",
@@ -19829,7 +19837,7 @@
     "marca": "PERLA DE CALVANO TORO da 5 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 17.0
+    "prezzo": 17.5
   },
   {
     "codiceAdm": "21424",
@@ -19837,7 +19845,7 @@
     "marca": "PERLA DE CALVANO TORO da 25 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 85.0
+    "prezzo": 87.5
   },
   {
     "codiceAdm": "19381",
@@ -20130,7 +20138,7 @@
   {
     "codiceAdm": "20070",
     "categoria": "Sigari",
-    "marca": "PLASENCIA RESERVA 1898 SAMPLER JJ 1.",
+    "marca": "PLASENCIA RESERVA 1898 SAMPLER da 5 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
     "prezzo": 48.0
@@ -20237,7 +20245,7 @@
     "marca": "POR LARRANAGA GALANES da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 120.0
+    "prezzo": 124.0
   },
   {
     "codiceAdm": "16835",
@@ -20245,7 +20253,7 @@
     "marca": "POR LARRAÑAGA MONTE-CARLO da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 200.0
+    "prezzo": 210.0
   },
   {
     "codiceAdm": "17875",
@@ -20253,7 +20261,7 @@
     "marca": "POR LARRAÑAGA PETIT CORONAS da 50 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 500.0
+    "prezzo": 515.0
   },
   {
     "codiceAdm": "18898",
@@ -20261,7 +20269,7 @@
     "marca": "POR LARRAÑAGA PICADORES da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 325.0
+    "prezzo": 335.0
   },
   {
     "codiceAdm": "19118",
@@ -20389,15 +20397,15 @@
     "marca": "PUNCH CORONATIONS da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 262.5
+    "prezzo": 270.0
   },
   {
     "codiceAdm": "16937",
     "categoria": "Sigari",
-    "marca": "PUNCH PETIT CORONATIONS da 1 pezzo 1.",
+    "marca": "PUNCH PETIT CORONATIONS da 1 pezzo 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 8.6
+    "prezzo": 10.3
   },
   {
     "codiceAdm": "21048",
@@ -20405,7 +20413,7 @@
     "marca": "PUNCH PETIT CORONATIONS da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 250.0
+    "prezzo": 257.5
   },
   {
     "codiceAdm": "21817",
@@ -20421,7 +20429,7 @@
     "marca": "PUNCH PUNCH 48 LCDH da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 205.0
+    "prezzo": 220.0
   },
   {
     "codiceAdm": "20124",
@@ -20429,7 +20437,7 @@
     "marca": "PUNCH PUNCH PUNCH da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 500.0
+    "prezzo": 515.0
   },
   {
     "codiceAdm": "21070",
@@ -20437,7 +20445,7 @@
     "marca": "PUNCH PUNCH PUNCH TUBOS da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 230.0
+    "prezzo": 237.0
   },
   {
     "codiceAdm": "19685",
@@ -20445,7 +20453,7 @@
     "marca": "PUNCH SHORT DE PUNCH da 10 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 160.0
+    "prezzo": 165.0
   },
   {
     "codiceAdm": "20962",
@@ -20453,7 +20461,7 @@
     "marca": "PUNCH TRIUNFOS da 5 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 77.5
+    "prezzo": 80.0
   },
   {
     "codiceAdm": "21107",
@@ -20461,7 +20469,7 @@
     "marca": "QUAI D'ORSAY CORONAS CLARO da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 387.5
+    "prezzo": 400.0
   },
   {
     "codiceAdm": "21822",
@@ -20485,7 +20493,7 @@
     "marca": "QUAI D'ORSAY N. 50 da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 135.0
+    "prezzo": 140.0
   },
   {
     "codiceAdm": "19353",
@@ -20493,15 +20501,15 @@
     "marca": "QUAI D'ORSAY N. 54 da 10 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 180.0
+    "prezzo": 190.0
   },
   {
     "codiceAdm": "21764",
     "categoria": "Sigari",
-    "marca": "QUAI D'ORSAY N° 54 CELLO da 10 pezzi 1.",
+    "marca": "QUAI D'ORSAY N° 54 CELLO da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 95.0
+    "prezzo": 100.0
   },
   {
     "codiceAdm": "19880",
@@ -20509,23 +20517,23 @@
     "marca": "QUAI D'ORSAY No. 50 da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 337.5
+    "prezzo": 350.0
   },
   {
     "codiceAdm": "20414",
     "categoria": "Sigari",
-    "marca": "QUAI D'ORSAY No. 52 da 10 pezzi 3.",
+    "marca": "QUAI D'ORSAY No. 52 da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 185.0
+    "prezzo": 200.0
   },
   {
     "codiceAdm": "20963",
     "categoria": "Sigari",
-    "marca": "QUAI D'ORSAY No. 52 da 25 pezzi 3.",
+    "marca": "QUAI D'ORSAY No. 52 da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 462.5
+    "prezzo": 500.0
   },
   {
     "codiceAdm": "19903",
@@ -20533,7 +20541,7 @@
     "marca": "QUAI D'ORSAY No. 54 da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 450.0
+    "prezzo": 475.0
   },
   {
     "codiceAdm": "19882",
@@ -20661,7 +20669,7 @@
     "marca": "QUINTERO BREVAS da 25 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 112.5
+    "prezzo": 115.0
   },
   {
     "codiceAdm": "18533",
@@ -20669,7 +20677,7 @@
     "marca": "QUINTERO FAVORITOS da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 125.0
+    "prezzo": 130.0
   },
   {
     "codiceAdm": "18655",
@@ -20677,7 +20685,7 @@
     "marca": "QUINTERO FAVORITOS da 5 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 25.0
+    "prezzo": 26.0
   },
   {
     "codiceAdm": "21159",
@@ -20685,7 +20693,7 @@
     "marca": "QUINTERO FAVORITOS EN CELLO da 5 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 12.0
+    "prezzo": 12.5
   },
   {
     "codiceAdm": "19651",
@@ -20693,7 +20701,7 @@
     "marca": "QUINTERO FAVORITOS TUBOS da 1 pezzo 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 6.0
+    "prezzo": 6.2
   },
   {
     "codiceAdm": "20519",
@@ -20701,7 +20709,7 @@
     "marca": "QUINTERO FAVORITOS TUBOS da 3 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 18.0
+    "prezzo": 18.6
   },
   {
     "codiceAdm": "21624",
@@ -20709,7 +20717,7 @@
     "marca": "QUINTERO LONDRES EXTRA da 25 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 112.5
+    "prezzo": 115.0
   },
   {
     "codiceAdm": "18889",
@@ -20717,7 +20725,7 @@
     "marca": "QUINTERO PETIT QUINTEROS da 25 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 100.0
+    "prezzo": 105.0
   },
   {
     "codiceAdm": "21820",
@@ -20725,7 +20733,7 @@
     "marca": "QUINTERO TUBULARES da 3 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 15.0
+    "prezzo": 15.6
   },
   {
     "codiceAdm": "19234",
@@ -20981,7 +20989,7 @@
     "marca": "RAFAEL GONZALEZ CORONAS DE LONSDALES da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 125.0
+    "prezzo": 130.0
   },
   {
     "codiceAdm": "17879",
@@ -20989,7 +20997,7 @@
     "marca": "RAFAEL GONZALEZ PANETELAS EXTRA da 25 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 112.5
+    "prezzo": 120.0
   },
   {
     "codiceAdm": "18523",
@@ -20997,7 +21005,7 @@
     "marca": "RAFAEL GONZALEZ PERLAS da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 175.0
+    "prezzo": 185.0
   },
   {
     "codiceAdm": "18801",
@@ -21005,7 +21013,7 @@
     "marca": "RAFAEL GONZALEZ PERLAS EN CELLO da 1 pezzo",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 3.5
+    "prezzo": 3.8
   },
   {
     "codiceAdm": "21160",
@@ -21013,7 +21021,7 @@
     "marca": "RAFAEL GONZALEZ PERLAS EN CELLO da 25 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 92.5
+    "prezzo": 95.0
   },
   {
     "codiceAdm": "17928",
@@ -21034,10 +21042,10 @@
   {
     "codiceAdm": "20521",
     "categoria": "Sigari",
-    "marca": "RAMON ALLONES ALLONES No.3 da 10 pezzi 3.",
+    "marca": "RAMON ALLONES ALLONES No.3 da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 195.0
+    "prezzo": 200.0
   },
   {
     "codiceAdm": "15506",
@@ -21045,7 +21053,7 @@
     "marca": "RAMON ALLONES ALLONES SPECIALLY SELECTED da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 450.0
+    "prezzo": 475.0
   },
   {
     "codiceAdm": "18466",
@@ -21053,7 +21061,7 @@
     "marca": "RAMON ALLONES ALLONES SUPERIORES da 10 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 174.0
+    "prezzo": 180.0
   },
   {
     "codiceAdm": "17654",
@@ -21061,7 +21069,7 @@
     "marca": "RAMON ALLONES GIGANTES da 25 pezzi 6.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 775.0
+    "prezzo": 800.0
   },
   {
     "codiceAdm": "19906",
@@ -21077,7 +21085,7 @@
     "marca": "RAMON ALLONES SELECTED CELLO da 1 pezzo 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 8.8
+    "prezzo": 9.2
   },
   {
     "codiceAdm": "21161",
@@ -21085,7 +21093,7 @@
     "marca": "RAMON ALLONES SELECTED CELLO da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 220.0
+    "prezzo": 230.0
   },
   {
     "codiceAdm": "15495",
@@ -21093,7 +21101,7 @@
     "marca": "RAMON ALLONES SMALL CLUB CORONAS da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 250.0
+    "prezzo": 257.5
   },
   {
     "codiceAdm": "20125",
@@ -21101,7 +21109,7 @@
     "marca": "RAMON ALLONES SPECIALLY SELECTED da 50 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 900.0
+    "prezzo": 950.0
   },
   {
     "codiceAdm": "18534",
@@ -21130,10 +21138,10 @@
   {
     "codiceAdm": "20959",
     "categoria": "Sigari",
-    "marca": "REY DEL MUNDO ROYAL SERIES da 20 pezzi 8.",
+    "marca": "REY DEL MUNDO ROYAL SERIES da 20 pezzi 9.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 870.0
+    "prezzo": 900.0
   },
   {
     "codiceAdm": "19437",
@@ -21482,10 +21490,10 @@
   {
     "codiceAdm": "21818",
     "categoria": "Sigari",
-    "marca": "ROMEO Y JULIETA AMANTES da 5 pezzi 15.",
+    "marca": "ROMEO Y JULIETA AMANTES da 5 pezzi 16.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 397.5
+    "prezzo": 400.0
   },
   {
     "codiceAdm": "21940",
@@ -21493,7 +21501,7 @@
     "marca": "ROMEO Y JULIETA AMANTES da 20 pezzi 13. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 350.0
+    "prezzo": 360.0
   },
   {
     "codiceAdm": "16803",
@@ -21509,7 +21517,7 @@
     "marca": "ROMEO Y JULIETA BELVEDERES da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 200.0
+    "prezzo": 205.0
   },
   {
     "codiceAdm": "19270",
@@ -21517,7 +21525,7 @@
     "marca": "ROMEO Y JULIETA CAZADORES da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 462.5
+    "prezzo": 485.0
   },
   {
     "codiceAdm": "19005",
@@ -21525,7 +21533,7 @@
     "marca": "ROMEO Y JULIETA CEDROS DE LUXE CDH da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 225.0
+    "prezzo": 240.0
   },
   {
     "codiceAdm": "19674",
@@ -21549,7 +21557,7 @@
     "marca": "ROMEO Y JULIETA CHURCHILLS da 25 pezzi 6.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 800.0
+    "prezzo": 825.0
   },
   {
     "codiceAdm": "21049",
@@ -21570,10 +21578,10 @@
   {
     "codiceAdm": "20836",
     "categoria": "Sigari",
-    "marca": "ROMEO Y JULIETA CUPIDOS da 20 pezzi 15. 1.",
+    "marca": "ROMEO Y JULIETA CUPIDOS da 20 pezzi 16. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 578.0
+    "prezzo": 640.0
   },
   {
     "codiceAdm": "20126",
@@ -21581,15 +21589,15 @@
     "marca": "ROMEO Y JULIETA DIANAS da 20 pezzi 13. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 320.0
+    "prezzo": 380.0
   },
   {
     "codiceAdm": "20156",
     "categoria": "Sigari",
-    "marca": "ROMEO Y JULIETA HIDALGOS da 20 pezzi 13. 1.",
+    "marca": "ROMEO Y JULIETA HIDALGOS da 20 pezzi 14. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 380.0
+    "prezzo": 440.0
   },
   {
     "codiceAdm": "18951",
@@ -21597,7 +21605,7 @@
     "marca": "ROMEO Y JULIETA MILLE FLEURS da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 90.0
+    "prezzo": 95.0
   },
   {
     "codiceAdm": "18997",
@@ -21605,7 +21613,7 @@
     "marca": "ROMEO Y JULIETA MILLE FLEURS da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 225.0
+    "prezzo": 237.5
   },
   {
     "codiceAdm": "22104",
@@ -21621,7 +21629,7 @@
     "marca": "ROMEO Y JULIETA NOBLES da 20 pezzi 12. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 220.0
+    "prezzo": 280.0
   },
   {
     "codiceAdm": "20522",
@@ -21629,7 +21637,7 @@
     "marca": "ROMEO Y JULIETA PETIT CHURCHILLS da 3 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 66.0
+    "prezzo": 69.0
   },
   {
     "codiceAdm": "18568",
@@ -21637,23 +21645,23 @@
     "marca": "ROMEO Y JULIETA PETIT CHURCHILLS da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 425.0
+    "prezzo": 437.5
   },
   {
     "codiceAdm": "20855",
     "categoria": "Sigari",
-    "marca": "ROMEO Y JULIETA PETIT CHURCHILLS CELLO da 1 pezzo 1.",
+    "marca": "ROMEO Y JULIETA PETIT CHURCHILLS CELLO da 1 pezzo 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 9.7
+    "prezzo": 10.2
   },
   {
     "codiceAdm": "21162",
     "categoria": "Sigari",
-    "marca": "ROMEO Y JULIETA PETIT CHURCHILLS CELLO da 25 pezzi 1.",
+    "marca": "ROMEO Y JULIETA PETIT CHURCHILLS CELLO da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 242.5
+    "prezzo": 255.0
   },
   {
     "codiceAdm": "18563",
@@ -21669,7 +21677,7 @@
     "marca": "ROMEO Y JULIETA PETIT ROYALES da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 300.0
+    "prezzo": 310.0
   },
   {
     "codiceAdm": "20771",
@@ -21677,7 +21685,7 @@
     "marca": "ROMEO Y JULIETA PETIT ROYALES da 3 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 48.0
+    "prezzo": 49.5
   },
   {
     "codiceAdm": "19650",
@@ -21693,7 +21701,7 @@
     "marca": "ROMEO Y JULIETA REGALIAS DE LONDRES da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 212.5
+    "prezzo": 220.0
   },
   {
     "codiceAdm": "18427",
@@ -21701,7 +21709,7 @@
     "marca": "ROMEO Y JULIETA ROMEO CELLO da 1 pezzo 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 6.2
+    "prezzo": 6.5
   },
   {
     "codiceAdm": "21163",
@@ -21709,7 +21717,7 @@
     "marca": "ROMEO Y JULIETA ROMEO CELLO da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 155.0
+    "prezzo": 162.5
   },
   {
     "codiceAdm": "17106",
@@ -21717,7 +21725,7 @@
     "marca": "ROMEO Y JULIETA ROMEO N. 2 da 1 pezzo 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 11.0
+    "prezzo": 11.5
   },
   {
     "codiceAdm": "20523",
@@ -21725,7 +21733,7 @@
     "marca": "ROMEO Y JULIETA ROMEO N. 2 da 3 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 33.0
+    "prezzo": 34.5
   },
   {
     "codiceAdm": "21050",
@@ -21733,7 +21741,7 @@
     "marca": "ROMEO Y JULIETA ROMEO N. 2 da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 275.0
+    "prezzo": 287.5
   },
   {
     "codiceAdm": "21051",
@@ -21741,7 +21749,7 @@
     "marca": "ROMEO Y JULIETA ROMEO N. 2 da 5 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 55.0
+    "prezzo": 57.5
   },
   {
     "codiceAdm": "16811",
@@ -21749,7 +21757,7 @@
     "marca": "ROMEO Y JULIETA ROMEO No. 1 da 1 pezzo 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 12.0
+    "prezzo": 12.5
   },
   {
     "codiceAdm": "21071",
@@ -21757,7 +21765,7 @@
     "marca": "ROMEO Y JULIETA ROMEO NO. 1 da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 300.0
+    "prezzo": 312.5
   },
   {
     "codiceAdm": "20524",
@@ -21765,7 +21773,7 @@
     "marca": "ROMEO Y JULIETA ROMEO NO. 1 da 3 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 36.0
+    "prezzo": 37.5
   },
   {
     "codiceAdm": "21597",
@@ -21773,7 +21781,7 @@
     "marca": "ROMEO Y JULIETA ROMEO NO. 1 TUBOS da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 120.0
+    "prezzo": 125.0
   },
   {
     "codiceAdm": "16813",
@@ -21781,7 +21789,7 @@
     "marca": "ROMEO Y JULIETA ROMEO No. 3 da 1 pezzo 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 10.5
+    "prezzo": 11.0
   },
   {
     "codiceAdm": "20525",
@@ -21789,7 +21797,7 @@
     "marca": "ROMEO Y JULIETA ROMEO NO. 3 da 3 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 31.5
+    "prezzo": 33.0
   },
   {
     "codiceAdm": "21052",
@@ -21797,7 +21805,7 @@
     "marca": "ROMEO Y JULIETA ROMEO NO. 3 da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 262.5
+    "prezzo": 275.0
   },
   {
     "codiceAdm": "21596",
@@ -21805,7 +21813,7 @@
     "marca": "ROMEO Y JULIETA ROMEO NO. 3 TUBOS da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 105.0
+    "prezzo": 110.0
   },
   {
     "codiceAdm": "17906",
@@ -21813,7 +21821,7 @@
     "marca": "ROMEO Y JULIETA SHORT CHURCHILLS da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 210.0
+    "prezzo": 220.0
   },
   {
     "codiceAdm": "20214",
@@ -21821,7 +21829,7 @@
     "marca": "ROMEO Y JULIETA SHORT CHURCHILLS da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 525.0
+    "prezzo": 550.0
   },
   {
     "codiceAdm": "19844",
@@ -21829,7 +21837,7 @@
     "marca": "ROMEO Y JULIETA SHORT CHURCHILLS CELLO da 1 pezzo 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 11.7
+    "prezzo": 12.3
   },
   {
     "codiceAdm": "21164",
@@ -21837,7 +21845,7 @@
     "marca": "ROMEO Y JULIETA SHORT CHURCHILLS CELLO da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 117.0
+    "prezzo": 123.0
   },
   {
     "codiceAdm": "21823",
@@ -21861,7 +21869,7 @@
     "marca": "ROMEO Y JULIETA SHORT CHURCHILLS TUBOS da 1 pezzo 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 20.9
+    "prezzo": 22.0
   },
   {
     "codiceAdm": "21072",
@@ -21869,7 +21877,7 @@
     "marca": "ROMEO Y JULIETA SHORT CHURCHILLS TUBOS da 3 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 75.0
+    "prezzo": 78.0
   },
   {
     "codiceAdm": "16814",
@@ -21877,7 +21885,7 @@
     "marca": "ROMEO Y JULIETA SPORTS LARGO da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 175.0
+    "prezzo": 180.0
   },
   {
     "codiceAdm": "18343",
@@ -21885,7 +21893,7 @@
     "marca": "ROMEO Y JULIETA WIDE CHURCHILLS da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 220.0
+    "prezzo": 230.0
   },
   {
     "codiceAdm": "20128",
@@ -21893,7 +21901,7 @@
     "marca": "ROMEO Y JULIETA WIDE CHURCHILLS da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 550.0
+    "prezzo": 575.0
   },
   {
     "codiceAdm": "20526",
@@ -21901,7 +21909,7 @@
     "marca": "ROMEO Y JULIETA WIDE CHURCHILLS da 3 pezzi 5.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 79.5
+    "prezzo": 82.5
   },
   {
     "codiceAdm": "19355",
@@ -21909,7 +21917,7 @@
     "marca": "ROMEO Y JULIETA WIDE CHURCHILLS CELLO da 1 pezzo 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 12.7
+    "prezzo": 13.2
   },
   {
     "codiceAdm": "21165",
@@ -21917,7 +21925,7 @@
     "marca": "ROMEO Y JULIETA WIDE CHURCHILLS CELLO da 10 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 127.0
+    "prezzo": 132.0
   },
   {
     "codiceAdm": "18443",
@@ -22146,10 +22154,10 @@
   {
     "codiceAdm": "21106",
     "categoria": "Sigari",
-    "marca": "SAINT LUIS REY LA CUNA da 10 pezzi 6.",
+    "marca": "SAINT LUIS REY LA CUNA da 10 pezzi 8.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 320.0
+    "prezzo": 420.0
   },
   {
     "codiceAdm": "19433",
@@ -22157,7 +22165,7 @@
     "marca": "SAINT LUIS REY REGIOS da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 350.0
+    "prezzo": 360.0
   },
   {
     "codiceAdm": "20841",
@@ -22189,23 +22197,23 @@
     "marca": "SAN CRISTOBAL DE LA HABANA EL PRINCIPE da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 250.0
+    "prezzo": 260.0
   },
   {
     "codiceAdm": "20239",
     "categoria": "Sigari",
-    "marca": "SAN CRISTOBAL DE LA HABANA LA PUNTA da 25 pezzi 3.",
+    "marca": "SAN CRISTOBAL DE LA HABANA LA PUNTA da 25 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 475.0
+    "prezzo": 500.0
   },
   {
     "codiceAdm": "19642",
     "categoria": "Sigari",
-    "marca": "SAN CRISTOBAL DE LA HABANA PRADO da 10 pezzi 3.",
+    "marca": "SAN CRISTOBAL DE LA HABANA PRADO da 10 pezzi 4.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 185.0
+    "prezzo": 200.0
   },
   {
     "codiceAdm": "19967",
@@ -22301,7 +22309,7 @@
     "marca": "SANCHO PANZA BELICOSOS da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 462.5
+    "prezzo": 475.0
   },
   {
     "codiceAdm": "16843",
@@ -22309,7 +22317,7 @@
     "marca": "SANCHO PANZA NON-PLUS da 25 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 262.5
+    "prezzo": 270.0
   },
   {
     "codiceAdm": "16504",
@@ -24325,7 +24333,7 @@
     "marca": "TRINIDAD FUNDADORES da 24 pezzi 14. 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 680.0
+    "prezzo": 704.0
   },
   {
     "codiceAdm": "19401",
@@ -25029,7 +25037,7 @@
     "marca": "VEGAFINA CORONAS TUBOS da 1 pezzo 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 6.7
+    "prezzo": 7.0
   },
   {
     "codiceAdm": "21053",
@@ -25037,7 +25045,7 @@
     "marca": "VEGAFINA CORONAS TUBOS da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 67.0
+    "prezzo": 70.0
   },
   {
     "codiceAdm": "21283",
@@ -25093,7 +25101,7 @@
     "marca": "VEGAFINA MINUTOS da 16 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 38.4
+    "prezzo": 40.0
   },
   {
     "codiceAdm": "20857",
@@ -25125,7 +25133,7 @@
     "marca": "VEGAFINA NICARAGUA ROBUSTO da 1 pezzo 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 7.1
+    "prezzo": 7.4
   },
   {
     "codiceAdm": "20423",
@@ -25133,7 +25141,7 @@
     "marca": "VEGAFINA NICARAGUA ROBUSTOS da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 177.5
+    "prezzo": 185.0
   },
   {
     "codiceAdm": "22117",
@@ -25149,7 +25157,7 @@
     "marca": "VEGAFINA NICARAGUA VULCANO da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 200.0
+    "prezzo": 207.5
   },
   {
     "codiceAdm": "20118",
@@ -25157,7 +25165,7 @@
     "marca": "VEGAFINA NICARAGUA VULCANOS da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 80.0
+    "prezzo": 83.0
   },
   {
     "codiceAdm": "21215",
@@ -25165,7 +25173,7 @@
     "marca": "VEGAFINA NICARAGUA VULCANOS TUBOS da 3 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 27.0
+    "prezzo": 27.6
   },
   {
     "codiceAdm": "21627",
@@ -25181,7 +25189,7 @@
     "marca": "VEGAFINA PERLAS da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 39.0
+    "prezzo": 40.0
   },
   {
     "codiceAdm": "18453",
@@ -25189,7 +25197,7 @@
     "marca": "VEGAFINA PERLAS TUBOS da 1 pezzo 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.2
+    "prezzo": 5.4
   },
   {
     "codiceAdm": "21054",
@@ -25197,7 +25205,7 @@
     "marca": "VEGAFINA PERLAS TUBOS da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 52.0
+    "prezzo": 54.0
   },
   {
     "codiceAdm": "18565",
@@ -25213,7 +25221,7 @@
     "marca": "VEGAFINA ROBUSTO TUBO da 3 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 24.3
+    "prezzo": 25.2
   },
   {
     "codiceAdm": "21055",
@@ -25245,7 +25253,7 @@
     "marca": "VEGAFINA SHORT BELICOSOS SERIE 2 da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 64.0
+    "prezzo": 66.0
   },
   {
     "codiceAdm": "21376",
@@ -25261,7 +25269,7 @@
     "marca": "VEGAFINA SHORT ROBUSTOS da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 60.0
+    "prezzo": 62.0
   },
   {
     "codiceAdm": "20368",
@@ -25277,7 +25285,7 @@
     "marca": "VEGAFINA VF 42L 1998 da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 82.0
+    "prezzo": 84.0
   },
   {
     "codiceAdm": "22116",
@@ -25301,7 +25309,7 @@
     "marca": "VEGAFINA VF 50 1998 da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 80.0
+    "prezzo": 82.0
   },
   {
     "codiceAdm": "21217",
@@ -25325,7 +25333,7 @@
     "marca": "VEGAFINA VF 52 1998 da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 88.0
+    "prezzo": 91.0
   },
   {
     "codiceAdm": "19953",
@@ -25333,7 +25341,7 @@
     "marca": "VEGAFINA VF 52 1998 da 5 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 44.0
+    "prezzo": 45.5
   },
   {
     "codiceAdm": "21218",
@@ -25349,7 +25357,7 @@
     "marca": "VEGAFINA VF 54 1998 da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 94.0
+    "prezzo": 97.0
   },
   {
     "codiceAdm": "19954",
@@ -25357,7 +25365,7 @@
     "marca": "VEGAFINA VF 54 1998 da 5 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 47.0
+    "prezzo": 48.5
   },
   {
     "codiceAdm": "21219",
@@ -25373,7 +25381,7 @@
     "marca": "VEGAFINA VF 56 1998 da 10 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 93.0
+    "prezzo": 96.0
   },
   {
     "codiceAdm": "21746",
@@ -25389,7 +25397,7 @@
     "marca": "VEGAFINA WONDERS COLLECTION DINASTIAS da 14 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 140.0
+    "prezzo": 175.0
   },
   {
     "codiceAdm": "21712",
@@ -25453,7 +25461,7 @@
     "marca": "VEGAS ROBAINA FAMOSOS da 25 pezzi 3.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 400.0
+    "prezzo": 412.5
   },
   {
     "codiceAdm": "19574",
@@ -25461,7 +25469,7 @@
     "marca": "VEGAS ROBAINA FAMOSOS CELLO da 1 pezzo 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 9.3
+    "prezzo": 9.6
   },
   {
     "codiceAdm": "21166",
@@ -25469,7 +25477,7 @@
     "marca": "VEGAS ROBAINA FAMOSOS CELLO da 25 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 232.5
+    "prezzo": 240.0
   },
   {
     "codiceAdm": "19644",
@@ -25477,7 +25485,7 @@
     "marca": "VEGUEROS CENTROFINOS da 16 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 176.0
+    "prezzo": 180.8
   },
   {
     "codiceAdm": "19814",
@@ -25485,7 +25493,7 @@
     "marca": "VEGUEROS CENTROFINOS da 4 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 44.0
+    "prezzo": 45.2
   },
   {
     "codiceAdm": "20782",
@@ -25493,7 +25501,7 @@
     "marca": "VEGUEROS CENTROGORDOS da 16 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 160.0
+    "prezzo": 164.8
   },
   {
     "codiceAdm": "21295",
@@ -25501,7 +25509,7 @@
     "marca": "VEGUEROS CENTROGORDOS da 4 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 40.0
+    "prezzo": 41.2
   },
   {
     "codiceAdm": "18834",
@@ -25509,7 +25517,7 @@
     "marca": "VEGUEROS ENTRETIEMPOS da 16 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 160.0
+    "prezzo": 164.8
   },
   {
     "codiceAdm": "18886",
@@ -25517,7 +25525,7 @@
     "marca": "VEGUEROS ENTRETIEMPOS da 4 pezzi 2.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 40.0
+    "prezzo": 41.2
   },
   {
     "codiceAdm": "18836",
@@ -25525,7 +25533,7 @@
     "marca": "VEGUEROS MANANITAS da 16 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 112.0
+    "prezzo": 115.2
   },
   {
     "codiceAdm": "18888",
@@ -25533,7 +25541,7 @@
     "marca": "VEGUEROS MANANITAS da 4 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 28.0
+    "prezzo": 28.8
   },
   {
     "codiceAdm": "21167",
@@ -25541,7 +25549,7 @@
     "marca": "VEGUEROS P. DEL RIO CELLO da 4 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 14.8
+    "prezzo": 15.2
   },
   {
     "codiceAdm": "18835",
@@ -25549,7 +25557,7 @@
     "marca": "VEGUEROS TAPADOS da 16 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 144.0
+    "prezzo": 148.8
   },
   {
     "codiceAdm": "18887",
@@ -25557,7 +25565,7 @@
     "marca": "VEGUEROS TAPADOS da 4 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 36.0
+    "prezzo": 37.2
   },
   {
     "codiceAdm": "3952",
@@ -26301,7 +26309,7 @@
     "marca": "AMIGOS da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 7.2
+    "prezzo": 7.4
   },
   {
     "codiceAdm": "3363",
@@ -26309,7 +26317,7 @@
     "marca": "AMIGOS AUTHENTIC 20 da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 7.2
+    "prezzo": 7.4
   },
   {
     "codiceAdm": "3926",
@@ -26317,7 +26325,7 @@
     "marca": "AMIGOS AUTHENTIC RED FILTER 10 da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 3.5
+    "prezzo": 3.6
   },
   {
     "codiceAdm": "3927",
@@ -26325,7 +26333,7 @@
     "marca": "AMIGOS AUTHENTIC WHITE FILTER 10 da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 3.5
+    "prezzo": 3.6
   },
   {
     "codiceAdm": "1970",
@@ -26333,7 +26341,7 @@
     "marca": "AMIGOS FILTER da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 7.2
+    "prezzo": 7.4
   },
   {
     "codiceAdm": "1926",
@@ -26341,7 +26349,7 @@
     "marca": "AMIGOS MEDIUM da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 4.1
+    "prezzo": 4.2
   },
   {
     "codiceAdm": "2622",
@@ -26357,7 +26365,7 @@
     "marca": "AMIGOS POCKET da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.9
+    "prezzo": 6.1
   },
   {
     "codiceAdm": "2548",
@@ -26365,7 +26373,7 @@
     "marca": "AMIGOS POCKET FILTER da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.9
+    "prezzo": 6.1
   },
   {
     "codiceAdm": "3698",
@@ -26381,7 +26389,7 @@
     "marca": "AMIGOS POCKET FILTRO AMERICAN BLEND da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.9
+    "prezzo": 6.1
   },
   {
     "codiceAdm": "2226",
@@ -26389,7 +26397,7 @@
     "marca": "AMIGOS RED FILTER 20 da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 7.2
+    "prezzo": 7.4
   },
   {
     "codiceAdm": "1969",
@@ -26725,7 +26733,7 @@
     "marca": "COHIBA CLUB da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 26.9
+    "prezzo": 27.6
   },
   {
     "codiceAdm": "17933",
@@ -26757,7 +26765,7 @@
     "marca": "COHIBA SHORT da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 19.1
+    "prezzo": 19.8
   },
   {
     "codiceAdm": "20465",
@@ -26781,7 +26789,7 @@
     "marca": "COHIBA WIDE SHORT 6 da 6 pezzi 1.",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 23.4
+    "prezzo": 23.7
   },
   {
     "codiceAdm": "3475",
@@ -27245,7 +27253,7 @@
     "marca": "J. CORTES MINI 20 da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 12.7
+    "prezzo": 13.0
   },
   {
     "codiceAdm": "20075",
@@ -27253,7 +27261,7 @@
     "marca": "J. CORTES MINI DOMINICAN 20 da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 12.7
+    "prezzo": 13.0
   },
   {
     "codiceAdm": "16548",
@@ -27352,20 +27360,20 @@
     "prezzo": 10.0
   },
   {
-    "codiceAdm": "2751",
-    "categoria": "Sigaretti",
-    "marca": "MEHARI'S GOLD SAHARA FILTER da 20 pezzi",
-    "modello": "",
-    "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 8.6
-  },
-  {
     "codiceAdm": "2167",
     "categoria": "Sigaretti",
     "marca": "MEHARI'S GOLD SAHARA FILTER da 5 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
     "prezzo": 2.0
+  },
+  {
+    "codiceAdm": "2751",
+    "categoria": "Sigaretti",
+    "marca": "MEHARI'S GOLD SAHARA FILTER da 20 pezzi",
+    "modello": "",
+    "formato": "Tariffa Ufficiale ADM",
+    "prezzo": 8.6
   },
   {
     "codiceAdm": "21767",
@@ -27397,7 +27405,7 @@
     "marca": "MINI COHIBA da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 20.3
+    "prezzo": 20.8
   },
   {
     "codiceAdm": "2102",
@@ -27437,7 +27445,7 @@
     "marca": "MONTECRISTO CLUB da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 22.6
+    "prezzo": 23.2
   },
   {
     "codiceAdm": "17934",
@@ -27453,7 +27461,7 @@
     "marca": "MONTECRISTO MINI da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 15.0
+    "prezzo": 15.7
   },
   {
     "codiceAdm": "1274",
@@ -27485,7 +27493,7 @@
     "marca": "MONTECRISTO SHORT da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 15.8
+    "prezzo": 16.4
   },
   {
     "codiceAdm": "20466",
@@ -27701,7 +27709,7 @@
     "marca": "NEOS EXO BLUE 10 da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 4.0
+    "prezzo": 4.1
   },
   {
     "codiceAdm": "3962",
@@ -27709,7 +27717,7 @@
     "marca": "NEOS EXO FILTER 10 da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 4.0
+    "prezzo": 4.1
   },
   {
     "codiceAdm": "3476",
@@ -27717,7 +27725,7 @@
     "marca": "NEOS MINI 20 da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 7.7
+    "prezzo": 7.9
   },
   {
     "codiceAdm": "3427",
@@ -27725,7 +27733,7 @@
     "marca": "NEOS MINI BLANC FILTER 20 da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 7.7
+    "prezzo": 7.9
   },
   {
     "codiceAdm": "3428",
@@ -27733,7 +27741,7 @@
     "marca": "NEOS MINI BLANC FILTER 5 da 5 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 2.4
+    "prezzo": 2.5
   },
   {
     "codiceAdm": "3425",
@@ -27741,7 +27749,7 @@
     "marca": "NEOS MINI CAPPRICCIO FILTER 20 da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 6.9
+    "prezzo": 7.1
   },
   {
     "codiceAdm": "3426",
@@ -27749,7 +27757,7 @@
     "marca": "NEOS MINI CAPPRICCIO FILTER 5 da 5 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 2.3
+    "prezzo": 2.5
   },
   {
     "codiceAdm": "2902",
@@ -27765,7 +27773,7 @@
     "marca": "NEOS MINI RED 20 da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 7.7
+    "prezzo": 7.9
   },
   {
     "codiceAdm": "3430",
@@ -27773,7 +27781,7 @@
     "marca": "NEOS MINI RED 5 da 5 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 2.4
+    "prezzo": 2.5
   },
   {
     "codiceAdm": "3181",
@@ -27781,7 +27789,7 @@
     "marca": "NEOS MINI RED FILTER 20 da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 7.7
+    "prezzo": 7.9
   },
   {
     "codiceAdm": "3182",
@@ -27789,7 +27797,7 @@
     "marca": "NEOS MINI RED FILTER 5 da 5 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 2.4
+    "prezzo": 2.5
   },
   {
     "codiceAdm": "2228",
@@ -27797,7 +27805,7 @@
     "marca": "NEOS PACIFIC CAPPRICCIO 10 da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.1
+    "prezzo": 5.3
   },
   {
     "codiceAdm": "3980",
@@ -27805,7 +27813,7 @@
     "marca": "NEOS PACIFIC CLASSIC 10 da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.1
+    "prezzo": 5.3
   },
   {
     "codiceAdm": "789",
@@ -27813,7 +27821,7 @@
     "marca": "NEOS PACIFIC RED 10 da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 5.1
+    "prezzo": 5.3
   },
   {
     "codiceAdm": "696",
@@ -27989,7 +27997,7 @@
     "marca": "PARTAGAS 20 MINI da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 12.2
+    "prezzo": 12.6
   },
   {
     "codiceAdm": "15500",
@@ -28053,7 +28061,7 @@
     "marca": "ROMEO Y JULIETA CLUB da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 19.2
+    "prezzo": 19.7
   },
   {
     "codiceAdm": "17081",
@@ -28069,7 +28077,7 @@
     "marca": "ROMEO Y JULIETA MINI da 20 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 12.4
+    "prezzo": 13.0
   },
   {
     "codiceAdm": "18101",
@@ -28397,7 +28405,7 @@
     "marca": "TRINIDAD SHORT da 10 pezzi",
     "modello": "",
     "formato": "Tariffa Ufficiale ADM",
-    "prezzo": 18.1
+    "prezzo": 18.6
   },
   {
     "codiceAdm": "20925",
